@@ -21,6 +21,8 @@
 
 4. افتح العنوان الذي يظهر في الطرفية، وغالبًا `http://127.0.0.1:4173`.
 
+يطبّق أمر التشغيل ترحيلات قاعدة البيانات المحلية تلقائيًا. الحسابات والملفات محلية على جهازك، ولا تُنشئ حسابًا مشتركًا على الموقع المنشور.
+
 تحتاج مزايا الذكاء الاصطناعي إلى إعداد مفتاح OpenRouter. تنزيل المشروع لا يضمّن مفتاحًا سريًا. بعض المحتوى والميزات المحفوظة محليًا تعمل دون اتصال بعد تحميلها، أما الذكاء الاصطناعي فيحتاج اتصالًا بالإنترنت.
 
 ## English
@@ -43,5 +45,7 @@ You can download the two manuals separately from the [`manuals` folder](https://
    ```
 
 4. Open the address printed in the terminal, usually `http://127.0.0.1:4173`.
+
+The dev command applies local database migrations automatically. Accounts and files stay local to your device; this does not create an account on the hosted website.
 
 AI features require an OpenRouter API key. The download does not include any secret key. Some locally stored content and features work offline after they have been downloaded; AI features require an internet connection.
