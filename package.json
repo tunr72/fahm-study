@@ -1,0 +1,46 @@
+{
+  "name": "fahm",
+  "version": "1.0.0",
+  "description": "Arabic study workspace with OpenRouter",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite preview --host 127.0.0.1 --port 4173",
+    "check": "node --check public/app.js",
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "build": "vite build && node scripts/generate-offline-precache.mjs",
+    "db:generate": "drizzle-kit generate",
+    "build:ios": "npm run build && node scripts/build-ios.mjs",
+    "ios:sync": "npm run build:ios && cap sync ios",
+    "ios:release": "npm run build && node scripts/build-ios.mjs --release && cap sync ios",
+    "ios:open": "cap open ios"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/ios": "^9.1.1",
+    "@capacitor/share": "^9.0.2",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "drizzle-orm": "0.45.2",
+    "jszip": "^3.10.1",
+    "katex": "0.19.1",
+    "mammoth": "^1.9.0",
+    "pdfjs-dist": "^4.10.38",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.1",
+    "@cloudflare/vite-plugin": "1.37.1",
+    "acorn": "^8.19.0",
+    "drizzle-kit": "0.31.10",
+    "typescript": "^7.0.2",
+    "vite": "8.0.13",
+    "wrangler": "4.92.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

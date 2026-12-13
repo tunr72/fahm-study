@@ -1,0 +1,13 @@
+node_modules/
+.env*
+*.tar.gz
+*.tgz
+*.log
+
+.playwright-cli/
+
+dist/
+.wrangler/
+.dev.vars*
+.sites-runtime/
+*.zip

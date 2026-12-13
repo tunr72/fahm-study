@@ -1,0 +1,48 @@
+import * as T from './vendor/three.module.js';
+import {mergeGeometries} from './vendor/BufferGeometryUtils.js';
+import {districts,terrainHeight} from './water-city-data.js';
+
+// District detail is constructed once when approached, then culled by distance.
+export function createCityDetail({scene,surfaces,owned,water,sun,hemi,renderer,terrainMaterial}){
+ const groups=new Map(),resources=new Set(),puddles=[];let wanted='morning',wetness=0,balanced=false,disposed=false;
+ const material=(color,options={})=>{const m=new T.MeshStandardMaterial({color,roughness:.65,...options});resources.add(m);return m;};
+ const steel=material(0x3b5555,{metalness:.7,roughness:.33}),brass=material(0xbba16b,{metalness:.65,roughness:.38}),paint=material(0x587b72,{metalness:.3}),rust=material(0x76513a),wet=material(0x506f5c,{roughness:.3}),stripe=material(0xcbb35e),lamp=material(0xe8d5a2,{emissive:0xffcb78,emissiveIntensity:.2});
+ const skyUniforms={zenith:{value:new T.Color(0x427caa)},horizon:{value:new T.Color(0xd8dfd1)},sunDirection:{value:new T.Vector3(-.5,.7,.2).normalize()}};
+ const skyMat=new T.ShaderMaterial({side:T.BackSide,depthWrite:false,uniforms:skyUniforms,vertexShader:'varying vec3 worldDir;void main(){worldDir=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec3 worldDir;uniform vec3 zenith;uniform vec3 horizon;uniform vec3 sunDirection;void main(){vec3 d=normalize(worldDir);float h=pow(max(d.y,0.),.55);vec3 c=mix(horizon,zenith,h);float halo=pow(max(dot(d,sunDirection),0.),48.);float disk=smoothstep(.99965,.9999,dot(d,sunDirection));c+=vec3(1.,.71,.37)*halo*.16+vec3(1.,.91,.7)*disk;gl_FragColor=vec4(c,1.);}'});resources.add(skyMat);const skyGeo=new T.SphereGeometry(430,32,20);resources.add(skyGeo);const sky=new T.Mesh(skyGeo,skyMat);sky.renderOrder=-100;scene.add(sky);
+ if(renderer.isWebGLRenderer){const loader=new T.TextureLoader();for(const [name,target,repeat]of [['concrete_wall_006',surfaces.concrete,1],['forest_ground_04',terrainMaterial,90]])if(target)for(const [kind,key]of [['color','map'],['normal','normalMap'],['roughness','roughnessMap']]){const texture=loader.load(new URL('./assets/water-city/'+name+'-'+kind+'.webp',import.meta.url).href,tex=>{if(disposed){tex.dispose();return;}renderer.domElement.dataset.assetsLoaded=String(Number(renderer.domElement.dataset.assetsLoaded||0)+1);target[key]=tex;if(kind==='normal')target.normalScale?.set(.28,.28);target.needsUpdate=true;},undefined,()=>{renderer.domElement.dataset.assetsFailed=String(Number(renderer.domElement.dataset.assetsFailed||0)+1);});texture.wrapS=texture.wrapT=T.RepeatWrapping;texture.repeat.set(repeat,repeat);texture.anisotropy=4;if(kind==='color')texture.colorSpace=T.SRGBColorSpace;resources.add(texture);}}
+ function builder(group){const geometries=new Map();function add(g,m,x=0,y=0,z=0,rotation){const o=new T.Mesh(g,m);o.position.set(x,y,z);if(rotation)o.rotation.set(...rotation);o.updateMatrix();g.applyMatrix4(o.matrix);const key=m.uuid+Object.keys(g.attributes).sort().join();if(!geometries.has(key))geometries.set(key,{m,list:[]});geometries.get(key).list.push(g);}
+  const box=(w,h,d,x,y,z,m=surfaces.concrete)=>add(worldUV(new T.BoxGeometry(w,h,d)),m,x,y,z);
+  const tube=(points,r=.06,m=steel)=>add(new T.TubeGeometry(new T.CatmullRomCurve3(points.map(p=>new T.Vector3(...p))),Math.max(8,points.length*6),r,6,false),m);
+  function rail(x,z,length,y=2.1,along='z'){for(let i=0;i<=length;i+=2){const a=along==='z'?x:x+i,b=along==='z'?z+i:z;box(.07,.9,.07,a,y+.45,b,steel);}for(const h of [.4,.9]){if(along==='z')box(.06,.05,length,x,y+h,z+length/2,steel);else box(length,.05,.06,x+length/2,y+h,z,steel);}}
+  function valve(x,y,z){tube([[x,y-.8,z],[x,y,z],[x+1,y,z]],.16,paint);add(new T.TorusGeometry(.3,.045,7,20),brass,x,y+.25,z,[-Math.PI/2,0,0]);box(.07,.4,.07,x,y,z,steel);}
+  function gauge(x,z,h=3){box(.22,h,.08,x,h/2,z,material(0xd9d7bd));for(let i=0;i<h*10;i++){const len=i%5===0?.2:.1;box(len,.018,.03,x+.12-len/2,i/10,z+.06,steel);}}
+  function stairs(x,z,height=2){for(let i=0;i<12;i++)box(1.2,height/12,.27,x,(i+.5)*height/12,z+i*.27);tube([[x-.6,.9,z],[x-.6,height+.9,z+3.2]],.04);tube([[x+.6,.9,z],[x+.6,height+.9,z+3.2]],.04);}
+  function finish(){for(const {m,list}of geometries.values()){const geo=mergeGeometries(list);for(const g of list)g.dispose();if(!geo)continue;resources.add(geo);const mesh=new T.Mesh(geo,m);mesh.castShadow=true;mesh.receiveShadow=true;group.add(mesh);}}
+  return {box,tube,rail,valve,gauge,stairs,add,finish};
+ }
+ function ensure(id){if(groups.has(id))return groups.get(id);const district=districts.find(d=>d.id===id);if(!district)return;const g=new T.Group();g.name='detail-'+id;g.userData.center=new T.Vector3(district.x,0,district.z);scene.add(g);groups.set(id,g);const b=builder(g),{box,tube,rail,valve,gauge,stairs,add}=b;
+  if(['channels','control','stilling'].includes(id)){const z0=id==='control'?-28:id==='channels'?-5:17,length=id==='control'?20:id==='channels'?19:22;
+   for(const x of [-11.4,-4.6]){rail(x,z0,length,1.72);for(let z=z0;z<z0+length;z+=3){box(.03,1.8,.035,x, .7,z,rust);box(.035,.38,2.8,x+(x< -8?.2:-.2),.7,z+1.4,wet);box(.8,.09,2.9,x+(x< -8?-.4:.4),1.75,z+1.4,surfaces.concrete);}}
+   gauge(-10.8,z0+3);gauge(-5.2,z0+length-3);stairs(-14,z0+2,2.1);
+   for(const z of [z0+3,z0+length-3]){valve(-13.3,1.1,z);box(1.1,.9,.65,-13.3,.5,z,paint);}
+   if(id==='control'){for(const x of [-11.8,-4.2]){box(.6,3,.8,x,3.3,-17,steel);tube([[x,3.8,-17],[x,5,-17]],.055,brass);}rail(-12,-17,8,3.5,'x');box(2,.9,1.1,-8,4,-17,paint);for(let i=0;i<10;i++)box(5.3,.06,.04,-8,1+i*.16,-16.8,steel);tube([[-13,0,-22],[-13,1,-22],[-13,1,-12],[-12,1,-12]],.12,paint);}
+   if(id==='stilling'){for(let i=0;i<6;i++)for(const x of [-10,-8,-6])box(.7,.4,.6,x,.1,28+i*1.3);for(let i=0;i<7;i++)box(6,.04,.13,-8,.76,24+i*1.2,lamp);}
+  }else if(id==='reservoir'){rail(-31,-35,46,4.8,'x');stairs(17,-38,4.5);for(const x of [-20,-8,4]){valve(x,5,-34);box(1.4,.6,1,x,4.9,-34,paint);}for(let x=-30;x<16;x+=4)box(.025,4,2.9,x,2,-34,rust);tube([[16,2,-49],[17,2,-49],[17,.1,-39],[12,.1,-33]],.35,paint);}
+  else if(id==='farms'){for(const x of [-55,-44,-33]){tube([[x,.1,20],[x,.1,49]],.075,paint);for(let z=23;z<49;z+=5){tube([[x,0,z],[x,1,z]],.035);add(new T.ConeGeometry(.09,.12,8),brass,x,1.1,z);}}valve(-30,1,28);box(1,.6,1,-30,.4,28,paint);for(let i=0;i<9;i++)box(1.2,.35,.5,-53+i*2,.05,52,surfaces.wood);}
+  else if(id==='aquifer'){for(const [x,z]of [[26,35],[37,43],[42,32]]){valve(x,1.9,z);tube([[x,1,z],[x+2,1,z],[x+2,.15,z+3]],.1,paint);gauge(x+1.8,z+.5,1.6);box(3,.15,3,x,-.2,z);rail(x-1.4,z-1.4,3,.2);}}
+  else if(id==='weather'){for(const [x,z]of [[27,-29],[48,-28],[40,-48]]){tube([[x,3.9,z],[x,5.1,z]],.04);add(new T.SphereGeometry(.1,8,6),steel,x,5.15,z);tube([[x-.7,5,z],[x+.7,5,z]],.025);for(const dx of [-.7,.7])add(new T.SphereGeometry(.13,8,6),brass,x+dx,5,z);box(.8,.9,.4,x,.7,z,paint);}rail(31,-36,16,.1,'x');}
+  else if(id==='urban'){for(let r=0;r<4;r++)for(let c=0;c<4;c++){const x=23+c*8,z=-18+r*8;box(1,.18,1,x+2,-.28,z+3,steel);for(let k=0;k<6;k++)box(.04,.025,.85,x+1.6+k*.14,-.17,z+3,lamp);box(1,.12,5.6,x-3.1,-.23,z,surfaces.concrete);}for(let z=-24;z<24;z+=10){tube([[17,0,z],[17,4,z],[18,4,z]],.06);box(.7,.15,.3,18,3.9,z,lamp);}}
+  else if(id==='models'){rail(-54,-16,18,.1,'x');stairs(-55,-20,1.3);for(let i=0;i<3;i++){box(2,.7,1.2,-51+i*4,.5,-14,paint);valve(-51+i*4,1.6,-14);}}
+  else if(id==='headwaters'){const path=[];for(let i=0;i<=32;i++){const z=-84+i*1.1,x=-42+Math.sin(i*.16)*8;path.push([x,terrainHeight(x,z)+.08,z]);}tube(path,.25,water);for(let i=0;i<26;i++){const z=-80+i*1.3,x=-42+Math.sin(i*.16)*8;add(new T.DodecahedronGeometry(.3,1),surfaces.rock,x+1,terrainHeight(x+1,z)+.1,z);}}
+  b.finish();return g;
+ }
+ // Wet asphalt accents are separate and affect only the storm illustration.
+ const puddleMat=material(0x314c4a,{transparent:true,opacity:0,roughness:.09,metalness:.2,depthWrite:false});for(let i=0;i<10;i++){const geo=new T.CircleGeometry(.6+(i%3)*.3,18);resources.add(geo);const o=new T.Mesh(geo,puddleMat);o.rotation.x=-Math.PI/2;o.scale.y=.5;o.position.set(13+(i%2)*.8,-.33,-25+i*6);scene.add(o);puddles.push(o);}
+ function update({camera,dt,time,weather,quality}){wanted=weather;balanced=quality==='balanced';const d=weather==='storm'?1:0;wetness=T.MathUtils.damp(wetness,d,1.3,dt);puddleMat.opacity=wetness*.5;surfaces.concrete.roughness=.88-wetness*.3;surfaces.steel.roughness=.38-wetness*.12;
+  const dusk=weather==='sunset',storm=weather==='storm',z=new T.Color(storm?0x516976:dusk?0x53647e:0x4b8cb6),h=new T.Color(storm?0x95aaa9:dusk?0xefc494:0xd8e0d2);skyUniforms.zenith.value.lerp(z,Math.min(1,dt*1.3));skyUniforms.horizon.value.lerp(h,Math.min(1,dt*1.3));sky.position.copy(camera.position);skyUniforms.sunDirection.value.copy(sun.position).normalize();
+  for(const district of districts){const distance=camera.position.distanceTo(new T.Vector3(district.x,2,district.z));if(distance<65)ensure(district.id);const group=groups.get(district.id);if(group)group.visible=distance<(balanced?70:110);}
+ }
+ return {ensure,update,get groups(){return groups;},dispose(){disposed=true;for(const g of groups.values())g.removeFromParent();sky.removeFromParent();for(const p of puddles)p.removeFromParent();for(const r of resources)r.dispose();}};
+}
+
+export function worldUV(g,units=2){const p=g.attributes.position,n=g.attributes.normal,uv=g.attributes.uv;if(!uv||!n)return g;for(let i=0;i<p.count;i++){const nx=Math.abs(n.getX(i)),ny=Math.abs(n.getY(i));uv.setXY(i,(nx>.5?p.getZ(i):p.getX(i))/units,(ny>.5?p.getZ(i):p.getY(i))/units);}return g;}

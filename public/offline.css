@@ -1,0 +1,1 @@
+.offline-banner:not([hidden]){position:fixed;z-index:1000;inset:10px 10px auto 10px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);box-shadow:var(--shadow);text-align:center;font-size:13px}

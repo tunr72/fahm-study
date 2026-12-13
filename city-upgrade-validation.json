@@ -1,0 +1,64 @@
+{
+  "baselineCommit": "5beb7b3fb9c33735483f2f63bb83d1f458b79ede",
+  "date": "2026-11-06",
+  "before": {
+    "medianFrameMs": 6.200000000000728,
+    "p95FrameMs": 6.5,
+    "fps": 161.29032258062622,
+    "viewport": [
+      1440,
+      1000
+    ],
+    "dpr": 1,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "renderer": {
+      "engine": "three.js r170",
+      "quality": "high",
+      "module": "energy",
+      "signature": "[{\"key\":\"E\",\"label\":\"الطاقة النوعية\",\"value\":1.9061291113406853,\"unit\":\"m\"},{\"key\":\"yc\",\"label\":\"العمق الحرج\",\"value\":1.0531194034473055,\"unit\":\"m\"},{\"key\":\"Ec\",\"label\":\"الطاقة الدنيا\",\"value\":1.4777353815261816,\"unit\":\"m\"},{\"key\":\"alternate\",\"label\":\"العمق المتبادل\",\"value\":0.6770372391330253,\"unit\":\"m\"},{\"key\":\"Fr\",\"label\":\"عدد فرود\",\"value\":0.3990867565347571,\"unit\":\"\"}]",
+      "activeMeshes": "1",
+      "fps": "160",
+      "weather": "morning"
+    },
+    "ui": "160 FPS · 108 رسم",
+    "drawCalls": 108
+  },
+  "after": {
+    "medianFrameMs": 6.299999999999272,
+    "p95FrameMs": 6.399999999999636,
+    "fps": 158.73015873017707,
+    "viewport": [
+      1440,
+      1000
+    ],
+    "dpr": 1,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "renderer": {
+      "engine": "three.js r170",
+      "quality": "high",
+      "weather": "morning",
+      "module": "energy",
+      "signature": "[{\"key\":\"E\",\"label\":\"الطاقة النوعية\",\"value\":1.9061291113406853,\"unit\":\"m\"},{\"key\":\"yc\",\"label\":\"العمق الحرج\",\"value\":1.0531194034473055,\"unit\":\"m\"},{\"key\":\"Ec\",\"label\":\"الطاقة الدنيا\",\"value\":1.4777353815261816,\"unit\":\"m\"},{\"key\":\"alternate\",\"label\":\"العمق المتبادل\",\"value\":0.6770372391330253,\"unit\":\"m\"},{\"key\":\"Fr\",\"label\":\"عدد فرود\",\"value\":0.3990867565347571,\"unit\":\"\"}]",
+      "activeMeshes": "3",
+      "fps": "160",
+      "drawCalls": "155",
+      "triangles": "305078",
+      "geometries": "241",
+      "textures": "29",
+      "assetsLoaded": "6"
+    },
+    "ui": "160 FPS · 155 رسم",
+    "drawCalls": 155
+  },
+  "environment": "Windows, Headless Chromium 156; 1440×1000, DPR 1, high quality, morning, reduced animation, identical control-station camera",
+  "interpretation": "requestAnimationFrame scheduling interval, not isolated GPU timing or a physical iPad benchmark",
+  "tests": [
+    "30 finite city states",
+    "107 calculator/mode/geometry states plus independent calculations",
+    "7 guided physical comparisons",
+    "135 source entries",
+    "77 source figures / 113 states",
+    "46 editable examples / 284 states",
+    "Browser: scenarios, search, source return, view modes, weather, cutaway, responsive viewport, backup content, voice context stub and reopen disposal"
+  ]
+}

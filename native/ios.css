@@ -1,0 +1,29 @@
+/* iOS-only: safe areas (notch, home indicator) and touch behaviour. */
+:root.native-ios { --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); --sal: env(safe-area-inset-left, 0px); --sar: env(safe-area-inset-right, 0px); -webkit-text-size-adjust: 100%; }
+.native-ios body { -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+.native-ios button { touch-action: manipulation; }
+.native-ios main { padding-top: var(--sat); box-sizing: border-box; }
+.native-ios .sidebar { padding-top: calc(34px + var(--sat)); }
+.native-ios .toast { bottom: calc(30px + var(--sab)); }
+.native-ios .robot-launcher { bottom: calc(28px + var(--sab)); }
+
+/* Full-screen books and simulators stay inside the safe area. */
+.native-ios dialog.interactive-book[open] { position: fixed; top: var(--sat); bottom: var(--sab); left: var(--sal); right: var(--sar); width: auto; max-width: none; height: auto; max-height: none; margin: 0; }
+
+@media (max-width: 700px) {
+  .native-ios .sidebar { height: calc(65px + var(--sab)); padding: 0 var(--sar) var(--sab) var(--sal); box-sizing: border-box; }
+  .native-ios main { padding-left: var(--sal); padding-right: var(--sar); }
+  .native-ios .robot-launcher { bottom: calc(80px + var(--sab)); }
+  .native-ios .assistant { bottom: calc(80px + var(--sab)); height: calc(100dvh - 100px - var(--sat) - var(--sab)); }
+  .native-ios .voice-call-panel { bottom: calc(78px + var(--sab)); max-height: calc(100dvh - 105px - var(--sat) - var(--sab)); }
+  .native-ios .toast { bottom: calc(145px + var(--sab)); }
+  /* 16px stops iOS from zooming the page when a field gets focus. */
+  .native-ios input, .native-ios select, .native-ios textarea { font-size: 16px !important; }
+}
+
+.native-dialog { width: min(520px, calc(100vw - 28px)); max-height: 85dvh; overflow: auto; }
+.native-dialog h2 { margin-top: 0; font-size: 19px; }
+.native-dialog p { line-height: 1.9; font-size: 14px; }
+.native-dialog .dialog-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.native-privacy iframe { display: block; width: 100%; height: 65dvh; border: 0; margin-top: 10px; background: #fff; border-radius: 8px; }
+.native-privacy-section > * { margin-inline-end: 10px; margin-bottom: 8px; }

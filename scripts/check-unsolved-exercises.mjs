@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {exampleIndices,exampleStatus} from '../public/source-examples.js';
+import {runExampleExperiment} from '../public/example-experiment.js';
+const data=JSON.parse(await readFile(new URL('../public/content/ce341-examples.json',import.meta.url))),all=data.books.flatMap(b=>b.examples),unsolved=all.filter(e=>e.hasSolution===false);
+assert.equal(data.coverage.reviewedSourcePages,424);assert.equal(data.coverage.sourcePdfs,13);assert.equal(all.length,135);assert.equal(unsolved.length,11);assert.equal(unsolved.filter(e=>e.exerciseType==='assignment').length,4);assert.equal(unsolved.filter(e=>e.exerciseType==='followup').length,4);
+for(const b of data.books){const u=exampleIndices(b.examples,'unsolved'),s=exampleIndices(b.examples,'solved'),f=exampleIndices(b.examples,'figures');assert.deepEqual([...u,...s,...f].sort((a,b)=>a-b),exampleIndices(b.examples));assert.ok(u.every(i=>b.examples[i].hasSolution===false));assert.ok(s.every(i=>b.examples[i].hasSolution===true));for(const e of b.examples){if(e.hasSolution===false)assert.match(exampleStatus(e),/غير محلول/);if(e.parentExampleId){const parent=b.examples.find(p=>p.exampleId===e.parentExampleId);assert.ok(parent);assert.ok(parent.unsolvedParts.includes(e.exampleId));}if(e.exerciseType==='assignment'){assert.equal(e.givens.length,0);assert.deepEqual(e.scene.parameters,{});assert.equal(e.hasSolution,false);}}}
+const energy=data.books.find(b=>b.sourceId==='2');assert.deepEqual(exampleIndices(energy.examples,'unsolved').map(i=>energy.examples[i].exampleId),['2-ex2-11','2-ex2-12']);
+const gate=all.find(e=>e.exampleId==='1-ex1-8-v2-followup'),r=runExampleExperiment(gate).results;assert.equal(r[0].symbol,'V₂');assert.ok(Math.abs(r[0].value-2.696/(2*.2))<.002);
+const jump=all.find(e=>e.exampleId==='5-ex6-3-downstream-followup'),jr=runExampleExperiment(jump).results;assert.equal(jr[0].symbol,'V₂');assert.equal(jr[1].symbol,'Fr₂');assert.ok(Math.abs(jr[0].value-1.794/1.5)<.002);
+console.log('11 source-unsolved tasks: 3 existing practices, 4 visible follow-up questions, 4 source homework prompts; filters partition correctly, parent links and downstream computations pass.');

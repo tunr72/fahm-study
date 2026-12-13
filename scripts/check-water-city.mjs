@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import * as T from '../public/vendor/three.module.js';
+import {createWaterCity} from '../public/water-city-world.js';
+import {districts,districtForModule,moduleForBook,sourceChannelValues} from '../public/water-city-data.js';
+import {modules,defaultValues} from '../public/simulator-modules.js';
+import {calculate} from '../public/water-simulator-core.js';
+const noop=()=>{},dom={style:{},dataset:{},addEventListener:noop,removeEventListener:noop,setAttribute:noop,getRootNode:()=>({addEventListener:noop,removeEventListener:noop}),remove:noop};
+globalThis.window={addEventListener:noop,removeEventListener:noop};globalThis.matchMedia=()=>({matches:false});globalThis.devicePixelRatio=1;globalThis.ResizeObserver=class{observe(){}disconnect(){}};globalThis.requestAnimationFrame=()=>1;globalThis.cancelAnimationFrame=noop;
+const host={append:noop,getBoundingClientRect:()=>({width:1280,height:800}),closest:()=>({open:true})};const rendererFactory=()=>({domElement:dom,shadowMap:{},setPixelRatio:noop,setSize:noop,dispose:noop,render:noop});
+const world=createWaterCity(host,{rendererFactory,reduced:true});let states=0;
+function finiteScene(){let vertices=0;world.inspect().scene.updateMatrixWorld(true);world.inspect().scene.traverse(o=>{assert.ok(o.position.toArray().every(Number.isFinite));assert.ok(o.scale.toArray().every(Number.isFinite));if(o.geometry?.attributes?.position){for(const v of o.geometry.attributes.position.array){assert.ok(Number.isFinite(v));vertices++;}}});assert.ok(vertices>10000);states++;}
+finiteScene();assert.equal(districts.length,10);for(const m of modules){assert.ok(districtForModule(m.id).modules.includes(m.id));world.setResult(calculate(m.id,defaultValues(m.id)),m.id);world.focus(districtForModule(m.id).id);finiteScene();}
+for(const shape of ['rectangular','trapezoidal','triangular','circular','semicircular','parabolic','inverted']){const v={...defaultValues('section'),shape,y:1,m:.5};world.setResult(calculate('section',v),'section');finiteScene();}
+for(const weather of ['morning','sunset','storm']){world.setWeather(weather);assert.equal(world.inspect().weather,weather);finiteScene();}
+for(const id of ['darcy','storage','well','wellfield']){world.setUnderground(false);world.setResult(calculate(id,defaultValues(id)),id);assert.equal(world.inspect().active.visible,false,id+' must not float above terrain');world.setUnderground(true);assert.equal(world.inspect().active.visible,true);world.inspect().scene.updateMatrixWorld(true);const bounds=new T.Box3().setFromObject(world.inspect().active);assert.ok(bounds.max.y<-.7,id+' result must stay below ground');assert.ok(bounds.min.y>=-7.4,id+' result outside illustrated aquifer');assert.equal(world.inspect().land.visible,true,'Other city terrain must remain visible');assert.equal(world.inspect().cutaway,1);world.setUnderground(false);assert.equal(world.inspect().active.visible,false);assert.equal(world.inspect().cutaway,0);}
+world.setUnderground(true);assert.equal(world.inspect().groundVisible,false);world.setUnderground(false);assert.equal(world.inspect().groundVisible,true);for(const quality of ['auto','high','balanced'])world.setQuality(quality);
+const books=JSON.parse(fs.readFileSync(new URL('../public/content/ce341-books.json',import.meta.url)));for(const b of books)assert.ok(modules.some(m=>m.id===moduleForBook(b.id)));
+const examples=JSON.parse(fs.readFileSync(new URL('../public/content/ce341-examples.json',import.meta.url)));const ex=examples.books.find(b=>b.bookId==='ce341-3').examples[0],seed=sourceChannelValues(ex);assert.equal(seed.B,10);assert.equal(seed.y,3);assert.equal(seed.n,.012);assert.equal(seed.mode,'discharge');assert.ok(Math.abs(calculate('manning',{...defaultValues('manning'),...seed}).Q-102.625242456)<1e-6);
+world.dispose();console.log(`${states} finite city geometry states, 10 districts, 19 calculators, 7 sections, 3 weather modes, groundwater cutaway, all 13 book links, source example seeding and disposal passed. CPU checks do not validate rendered image or device FPS.`);

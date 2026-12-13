@@ -1,0 +1,92 @@
+[
+  {
+    "asset": "concrete_wall_006",
+    "kind": "color",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_006/concrete_wall_006_diff_1k.jpg",
+    "assetPage": "https://polyhaven.com/a/concrete_wall_006",
+    "license": "CC0",
+    "licensePage": "https://polyhaven.com/license",
+    "local": "concrete_wall_006-color.webp",
+    "size": 253956,
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "sha256": "e8c44aa13854789d5684e70c708edff2698fe8ea1e356b78780ccce7c466b892"
+  },
+  {
+    "asset": "concrete_wall_006",
+    "kind": "normal",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_006/concrete_wall_006_nor_gl_1k.jpg",
+    "assetPage": "https://polyhaven.com/a/concrete_wall_006",
+    "license": "CC0",
+    "licensePage": "https://polyhaven.com/license",
+    "local": "concrete_wall_006-normal.webp",
+    "size": 2015892,
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "sha256": "d98cf00d3d04e718a5e79e11bdd34aff3ef3197c859e31a07c78d16904b5ca1b"
+  },
+  {
+    "asset": "concrete_wall_006",
+    "kind": "roughness",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_006/concrete_wall_006_rough_1k.jpg",
+    "assetPage": "https://polyhaven.com/a/concrete_wall_006",
+    "license": "CC0",
+    "licensePage": "https://polyhaven.com/license",
+    "local": "concrete_wall_006-roughness.webp",
+    "size": 6248,
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "sha256": "5d60d4fe0a747dc642984c235de948718c535557d2afd8f34ade6824688c9633"
+  },
+  {
+    "asset": "forest_ground_04",
+    "kind": "color",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_diff_1k.jpg",
+    "assetPage": "https://polyhaven.com/a/forest_ground_04",
+    "license": "CC0",
+    "licensePage": "https://polyhaven.com/license",
+    "local": "forest_ground_04-color.webp",
+    "size": 459122,
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "sha256": "98da348b314d2c7f3cf7fd206e23cbb94044dc7750c1f7cebeef466467676e0e"
+  },
+  {
+    "asset": "forest_ground_04",
+    "kind": "normal",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_nor_gl_1k.jpg",
+    "assetPage": "https://polyhaven.com/a/forest_ground_04",
+    "license": "CC0",
+    "licensePage": "https://polyhaven.com/license",
+    "local": "forest_ground_04-normal.webp",
+    "size": 2135270,
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "sha256": "4a5f8fc968e1159aac80a71a4e800eec12ab84f909667f17cc4449068429194e"
+  },
+  {
+    "asset": "forest_ground_04",
+    "kind": "roughness",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_rough_1k.jpg",
+    "assetPage": "https://polyhaven.com/a/forest_ground_04",
+    "license": "CC0",
+    "licensePage": "https://polyhaven.com/license",
+    "local": "forest_ground_04-roughness.webp",
+    "size": 225736,
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "sha256": "55d5b4a5a883cf09b086a6be12e706808a20d7c0bf85056ffd3a8789700056ae"
+  }
+]

@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {readCompletion,speechPassages,passageQueue} from '../public/chat-stream.js';
+const enc=new TextEncoder(),delta=t=>'data: '+JSON.stringify({choices:[{delta:{content:t}}]})+'\n\n';
+function response(s,step=1){const bytes=enc.encode(s);return new Response(new ReadableStream({start(c){for(let i=0;i<bytes.length;i+=step)c.enqueue(bytes.slice(i,i+step));c.close();}}),{headers:{'Content-Type':'text/event-stream'}});}
+for(const step of [1,3,19,10000]){let updates=[];const r=await readCompletion(response(': comment\n\n'+delta('العمق 1.82 م. ')+delta('ما الخطوة التالية؟')+'data: {"choices":[{"delta":{},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',step),(d,full)=>updates.push(full));assert.equal(r.text,'العمق 1.82 م. ما الخطوة التالية؟');assert.equal(updates.length,2);}
+await assert.rejects(readCompletion(response(delta('نص جزئي')),()=>{}),/انقطع/);await assert.rejects(readCompletion(response('data: {"error":{"message":"provider failed"}}\n\n'),()=>{}),/provider failed/);await assert.rejects(readCompletion(new Response('{"error":{}}',{status:402}),()=>{}),/رصيد/);
+const plain=await readCompletion(new Response('{"choices":[{"message":{"content":"رد عادي"}}]}'),()=>{});assert.equal(plain.text,'رد عادي');
+let rest='',spoken=[];for(const s of ['العمق 1.','82 م.',' ما العلاقة؟']){const r=speechPassages(rest+s);spoken.push(...r.parts);rest=r.rest;}spoken.push(...speechPassages(rest,true).parts);assert.deepEqual(spoken,['العمق 1.82 م.','ما العلاقة؟']);
+const a=new AbortController(),q=passageQueue(a.signal),got=[];const collect=(async()=>{for await(const p of q)got.push(p);})();q.push('أ');q.push('ب');q.close();await collect;assert.deepEqual(got,['أ','ب']);const b=new AbortController(),q2=passageQueue(b.signal),pending=q2[Symbol.asyncIterator]().next();b.abort();assert.equal((await pending).done,true);
+console.log('Streaming UTF-8/SSE chunk boundaries, early deltas, provider errors, truncation, JSON fallback, decimal-safe speech passages and cancellation passed.');

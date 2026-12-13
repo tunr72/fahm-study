@@ -1,0 +1,3387 @@
+{
+  "schemaVersion": 1,
+  "scopeArabic": "خريطة مصادر لمحاكي تعليمي يغطي محتوى CE341 الحالي بالمعادلات المدعومة وقراءات المفاهيم؛ ليست دعوى لمحاكاة CFD أو لكل طرق هندسة المياه.",
+  "sources": [
+    {
+      "sourceId": "0",
+      "bookId": "ce341-0",
+      "filename": "0. CE341 WRE Course details_.pdf",
+      "pageCount": 31,
+      "sourceHash": "3412d06b26b9a177c311ab0d9aeaed2c067eb2e94acba52b292093d08d353ab9"
+    },
+    {
+      "sourceId": "1",
+      "bookId": "ce341-1",
+      "filename": "1. CE 341 WRE - Introduction.pdf",
+      "pageCount": 33,
+      "sourceHash": "e148f4a63aa5e1f79516b4f55b3fa0952849689ed8ae4573b4f3cc08d2bfc3c0"
+    },
+    {
+      "sourceId": "2",
+      "bookId": "ce341-2",
+      "filename": "2. CE341 Specific Energy.pdf",
+      "pageCount": 33,
+      "sourceHash": "03bc0c95e9bdf83e5133083f3d1c60f94cf741a410dc463920eff917dd530ceb"
+    },
+    {
+      "sourceId": "3",
+      "bookId": "ce341-3",
+      "filename": "3. CE341 Uniform Flow.pdf",
+      "pageCount": 35,
+      "sourceHash": "3c2aa9c5e836b3ecc5c8c3b204031e455fb86eace1adad5cc2b9130266247800"
+    },
+    {
+      "sourceId": "3-sultan",
+      "bookId": "ce341-3-sultan",
+      "filename": "3. CE341 Uniform Flow-Sultan-sa.pdf",
+      "pageCount": 35,
+      "sourceHash": "78c32d401d9f45c81d44a8f11bc3bcc1a164b0d25f044e49fc5fb43f65bc484f"
+    },
+    {
+      "sourceId": "4",
+      "bookId": "ce341-4",
+      "filename": "4. CE341 Gradually Varied Flow.pdf",
+      "pageCount": 28,
+      "sourceHash": "7ce4811d16d88debc0944833481fe1be45074387714a9ddcf63e733f38eb40b1"
+    },
+    {
+      "sourceId": "4-sultan",
+      "bookId": "ce341-4-sultan",
+      "filename": "4. CE341 Gradually Varied Flow-Sultan-sa.pdf",
+      "pageCount": 26,
+      "sourceHash": "1c4ce929afb723fd59be976029cb8dce3334fc3e2cc92af0a5276efadeaa9691"
+    },
+    {
+      "sourceId": "5",
+      "bookId": "ce341-5",
+      "filename": "5. CE341Rapidly Varied Flow – Hydraulic Jump.pdf",
+      "pageCount": 19,
+      "sourceHash": "032bd4ce331338b6161dba9a6ad286089cc88a772468ae1b2247149dca978bcf"
+    },
+    {
+      "sourceId": "6",
+      "bookId": "ce341-6",
+      "filename": "6. CE341 Dimensional Analyis-n.pdf",
+      "pageCount": 42,
+      "sourceHash": "0c6ae620e7bbd114c67d4517836c581fffd1a96077aede47a665ec25a6749115"
+    },
+    {
+      "sourceId": "7",
+      "bookId": "ce341-7",
+      "filename": "7. CE341 SWH - Rainfall-1.pdf",
+      "pageCount": 56,
+      "sourceHash": "2464ab1f2ab3f1ac2df9b015753100bdd20282aca527a0a1d0548ae5ea3273d4"
+    },
+    {
+      "sourceId": "8",
+      "bookId": "ce341-8",
+      "filename": "8. CE341 SWH Runoff-1.pdf",
+      "pageCount": 20,
+      "sourceHash": "959d028f097d5753f5f2f658201161317a4dba316e11c5ed9d4488ea5c0fc930"
+    },
+    {
+      "sourceId": "9",
+      "bookId": "ce341-9",
+      "filename": "9. CE341 Groundwater A.pdf",
+      "pageCount": 33,
+      "sourceHash": "34d0fb46930681bd745aaed38d787546ef4e08baf69b28b90332524ae095a26b"
+    },
+    {
+      "sourceId": "10",
+      "bookId": "ce341-10",
+      "filename": "10. CE341 Groundwater B.pdf",
+      "pageCount": 33,
+      "sourceHash": "65f3e514a990e4627e2992f95262506d1b6c9c4fe9da5f59fcd7e3552548446b"
+    }
+  ],
+  "modules": [
+    {
+      "id": "section",
+      "titleArabic": "هندسة المقاطع والاستمرارية",
+      "references": [
+        {
+          "sourceId": "1",
+          "bookId": "ce341-1",
+          "filename": "1. CE 341 WRE - Introduction.pdf",
+          "pages": [
+            2,
+            3,
+            4,
+            20
+          ],
+          "lessonIndices": [
+            0,
+            1,
+            6
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": []
+        },
+        {
+          "sourceId": "2",
+          "bookId": "ce341-2",
+          "filename": "2. CE341 Specific Energy.pdf",
+          "pages": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "lessonIndices": [
+            4,
+            5,
+            6
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "2-ex3",
+            "2-ex4",
+            "2-ex5"
+          ],
+          "figureIds": [
+            "2-figure-rectangular",
+            "2-figure-trapezoidal",
+            "2-figure-triangular",
+            "2-figure-circular"
+          ]
+        },
+        {
+          "sourceId": "3",
+          "bookId": "ce341-3",
+          "filename": "3. CE341 Uniform Flow.pdf",
+          "pages": [
+            7,
+            17,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "lessonIndices": [
+            1,
+            5,
+            6,
+            7
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": [
+            "3-figure-rectangular",
+            "3-figure-trapezoidal",
+            "3-figure-triangular",
+            "3-figure-circular",
+            "3-figure-parabolic",
+            "3-figure-semicircular"
+          ]
+        },
+        {
+          "sourceId": "3-sultan",
+          "bookId": "ce341-3-sultan",
+          "filename": "3. CE341 Uniform Flow-Sultan-sa.pdf",
+          "pages": [
+            7,
+            17,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "lessonIndices": [
+            1,
+            5,
+            6,
+            7
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": [
+            "3-sultan-figure-rectangular",
+            "3-sultan-figure-trapezoidal",
+            "3-sultan-figure-triangular",
+            "3-sultan-figure-circular",
+            "3-sultan-figure-parabolic",
+            "3-sultan-figure-semicircular"
+          ]
+        }
+      ],
+      "formulas": [
+        "A=(b+my)y,\\quad T=b+2my,\\quad P=b+2y\\sqrt{1+m^2}",
+        "R=A/P,\\quad D_h=A/T,\\quad Q=AV,\\quad Fr=V/\\sqrt{gD_h}",
+        "\\varphi=2\\cos^{-1}(1-2y/D),\\quad A=\\frac{D^2}{8}(\\varphi-\\sin\\varphi),\\quad P=D\\varphi/2,\\quad T=2\\sqrt{Dy-y^2}",
+        "A_{\\mathrm{parabola}}=\\frac23 Ty,\\quad P_{\\mathrm{source}}\\approx T+\\frac{8y^2}{3T}"
+      ],
+      "assumptionsArabic": [
+        "هندسة مقطع منشوري وسطح حر؛ A بالمتر المربع، وP وT وy بالمتر.",
+        "المثلث حالة b=0 وm>0. للمقطع المائل إلى الداخل يلزم T>0 وA>0.",
+        "الدائرة جزئية الامتلاء: 0<y<D. لا يعامل المجرى الممتلئ كجريان مفتوح."
+      ],
+      "numericalScopeArabic": [
+        "حساب A وP وT وR وD_h والسرعة وفرود للمقاطع المدعومة."
+      ],
+      "qualitativeScopeArabic": [
+        "شرح الأشكال الستة والقنوات المنشورية والطبيعية والحدود المتحركة."
+      ],
+      "notesArabic": [
+        "φ هنا زاوية القوس المبتل الكاملة؛ ملف الطاقة يسميها 2θ، وجدول الجريان المنتظم يسميها θ.",
+        "محيط القطع المكافئ في المصدر تقريبي. يمكن إضافة حساب دقيق لطول القوس وتسميته حسابًا هندسيًا إضافيًا.",
+        "علاقات نصف الدائرة A=πr²/2 وP=πr وR=r/2 تخص الامتلاء إلى الحافة y=r فقط."
+      ],
+      "additionalGeometricFormula": "y=az^2,\\ z_0=\\sqrt{y/a},\\quad P=z_0\\sqrt{1+4a^2z_0^2}+\\frac{\\operatorname{arsinh}(2az_0)}{2a}"
+    },
+    {
+      "id": "energy",
+      "titleArabic": "الطاقة النوعية والجريان الحرج",
+      "references": [
+        {
+          "sourceId": "1",
+          "bookId": "ce341-1",
+          "filename": "1. CE 341 WRE - Introduction.pdf",
+          "pages": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "lessonIndices": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "1-ex1-7",
+            "1-ex1-8",
+            "1-ex1-8-v2-followup"
+          ],
+          "figureIds": []
+        },
+        {
+          "sourceId": "2",
+          "bookId": "ce341-2",
+          "filename": "2. CE341 Specific Energy.pdf",
+          "pages": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "lessonIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "2-ex1",
+            "2-ex3",
+            "2-ex4",
+            "2-ex5"
+          ],
+          "figureIds": [
+            "2-figure-rectangular",
+            "2-figure-trapezoidal",
+            "2-figure-triangular",
+            "2-figure-circular"
+          ]
+        }
+      ],
+      "formulas": [
+        "E=y+\\alpha Q^2/(2gA^2)",
+        "\\frac{dE}{dy}=1-\\frac{\\alpha Q^2T}{gA^3}",
+        "\\alpha=1:\\quad Fr_c=1,\\quad y_c=(q^2/g)^{1/3},\\quad E_c=3y_c/2"
+      ],
+      "assumptionsArabic": [
+        "تصريف ثابت ومقطع معلوم وميل صغير؛ النموذج المبسط يستخدم α=1.",
+        "العمق البديل هو جذر الطاقة على الفرع المقابل إذا وجد ضمن الارتفاع المتاح للمقطع."
+      ],
+      "numericalScopeArabic": [
+        "منحنى E(y)، والعمق الحرج والعمق البديل وفرود والتصنيف."
+      ],
+      "qualitativeScopeArabic": [
+        "توزيع السرعة ومعاملا تصحيح الطاقة والزخم والضغط في القنوات كبيرة الميل."
+      ],
+      "notesArabic": [
+        "عند α ثابت مختلف عن 1، شرط حد الطاقة الأدنى هو αFr²=1، فلا يطابق Fr=1 حرفيًا.",
+        "قد لا يوجد عمق بديل داخل قطر مجرى دائري أو ارتفاع مقطع نصف دائري محدود."
+      ]
+    },
+    {
+      "id": "transition",
+      "titleArabic": "البوابات والحدبات والتضيّق",
+      "references": [
+        {
+          "sourceId": "1",
+          "bookId": "ce341-1",
+          "filename": "1. CE 341 WRE - Introduction.pdf",
+          "pages": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "lessonIndices": [
+            6
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "1-ex1-7",
+            "1-ex1-8",
+            "1-ex1-8-v2-followup"
+          ],
+          "figureIds": []
+        },
+        {
+          "sourceId": "2",
+          "bookId": "ce341-2",
+          "filename": "2. CE341 Specific Energy.pdf",
+          "pages": [
+            21,
+            22,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "lessonIndices": [
+            7
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "2-ex2-10",
+            "2-ex2-11",
+            "2-ex2-12"
+          ],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "z_1+y_1+\\alpha_1 V_1^2/(2g)=z_2+y_2+\\alpha_2 V_2^2/(2g)+h_L",
+        "Q=A_1V_1=A_2V_2",
+        "\\Delta z_{\\mathrm{crit}}=E_1-E_c-h_L"
+      ],
+      "assumptionsArabic": [
+        "جريان مستقر، مع ضغط هيدروستاتيكي في المقطعين خارج منطقة التحول السريع.",
+        "يحدد نوع الفقد صراحة: رأس ثابت، أو نسبة من رأس السرعة، أو نسبة من العمق."
+      ],
+      "numericalScopeArabic": [
+        "حل التصريف من المناسيب والمساحتين، أو العمق الثاني من الطاقة؛ كشف الاختناق عند E_available<Ec."
+      ],
+      "qualitativeScopeArabic": [
+        "التحكم الحرج وأثر الحدبة على الجريان دون الحرج وفوقه."
+      ],
+      "notesArabic": [
+        "مثال 1.7 يستخدم فقدًا قدره 0.1 من رأس سرعة المنبع؛ مثال 1.8 يستخدم 0.1 من عمق المنبع.",
+        "مثال 2.11 يحتاج تعديل عمق المنبع عند الاختناق؛ لا يعرض جذر غير فيزيائي لطاقة غير كافية."
+      ]
+    },
+    {
+      "id": "momentum",
+      "titleArabic": "الزخم والقوة على البوابة والعائق",
+      "references": [
+        {
+          "sourceId": "1",
+          "bookId": "ce341-1",
+          "filename": "1. CE 341 WRE - Introduction.pdf",
+          "pages": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "lessonIndices": [
+            7
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "1-ex1-9",
+            "1-ex1-10"
+          ],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "\\sum F_x=\\rho Q(\\beta_2V_2-\\beta_1V_1)",
+        "P_i=\\rho gB y_i^2/2",
+        "F_{\\mathrm{water\\ on\\ body}}=P_1-P_2-\\rho Q(\\beta_2V_2-\\beta_1V_1)"
+      ],
+      "assumptionsArabic": [
+        "قناة أفقية مستطيلة وقوتا ضغط هيدروستاتيكي في المقطعين.",
+        "يحدد المحور والإشارة، ويهمل احتكاك القاع في الموازنة المختصرة."
+      ],
+      "numericalScopeArabic": [
+        "القوة الموقعة على الجسم من Q وB وy1 وy2 ومعاملات الزخم عند دعمها."
+      ],
+      "qualitativeScopeArabic": [
+        "حجم السيطرة والفرق بين قوة الجسم على الماء والقوة المعاكسة."
+      ],
+      "notesArabic": [
+        "المثالان 1.9 و1.10 اشتقاقان رمزيان، وبعض النتائج لكل وحدة عرض؛ لا ينسب عرض عددي للرسم الأصلي."
+      ]
+    },
+    {
+      "id": "manning",
+      "titleArabic": "ماننج والعمق المنتظم والمقطع الكفء",
+      "references": [
+        {
+          "sourceId": "3",
+          "bookId": "ce341-3",
+          "filename": "3. CE341 Uniform Flow.pdf",
+          "pages": [
+            3,
+            4,
+            7,
+            8,
+            9,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "lessonIndices": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "3-ex3-4",
+            "3-ex3-5",
+            "3-ex3-6",
+            "3-ex3-7",
+            "3-ex3-8",
+            "3-ex3-14",
+            "3-ex3-16",
+            "3-ex3-5-why-r"
+          ],
+          "figureIds": [
+            "3-figure-rectangular",
+            "3-figure-trapezoidal",
+            "3-figure-triangular",
+            "3-figure-circular",
+            "3-figure-parabolic",
+            "3-figure-semicircular"
+          ]
+        },
+        {
+          "sourceId": "3-sultan",
+          "bookId": "ce341-3-sultan",
+          "filename": "3. CE341 Uniform Flow-Sultan-sa.pdf",
+          "pages": [
+            3,
+            4,
+            7,
+            8,
+            9,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "lessonIndices": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "3-sultan-ex3-4",
+            "3-sultan-ex3-5",
+            "3-sultan-ex3-6",
+            "3-sultan-ex3-7",
+            "3-sultan-ex3-8",
+            "3-sultan-ex3-14",
+            "3-sultan-ex3-16",
+            "3-sultan-ex3-5-why-r"
+          ],
+          "figureIds": [
+            "3-sultan-figure-rectangular",
+            "3-sultan-figure-trapezoidal",
+            "3-sultan-figure-triangular",
+            "3-sultan-figure-circular",
+            "3-sultan-figure-parabolic",
+            "3-sultan-figure-semicircular"
+          ]
+        }
+      ],
+      "formulas": [
+        "Q=\\frac{A R^{2/3}\\sqrt{S_0}}{n},\\quad \\tau_0=\\rho g R S_0",
+        "S_0=\\left(\\frac{Qn}{AR^{2/3}}\\right)^2,\\quad n=\\frac{AR^{2/3}\\sqrt{S_0}}Q",
+        "b_{\\mathrm{opt,rect}}=2y,\\quad R_{\\mathrm{opt}}=y/2",
+        "b_{\\mathrm{opt,trap}}=2y(\\sqrt{1+m^2}-m),\\quad m_{\\mathrm{free,opt}}=1/\\sqrt3"
+      ],
+      "assumptionsArabic": [
+        "نظام SI وجريان منتظم ومجرى منشوري؛ S0=Sf>0 وn>0.",
+        "التصميم الكفء يثبت المساحة والخشونة والميل؛ يبقى m مفروضًا إذا أعطي في المسألة."
+      ],
+      "numericalScopeArabic": [
+        "حل Q أوy0 أوn أوS0، وتصميم المقطع الكفء تحت القيود المحددة."
+      ],
+      "qualitativeScopeArabic": [
+        "الفرق بين المنتظم والمستقر، وطبيعة خشونة الحدود."
+      ],
+      "notesArabic": [
+        "قد تكون Q(y) غير رتيبة في دائرة قريبة من الامتلاء؛ يجب تحديد فرع الجذر وفحص الحلول.",
+        "جدول ص31 يتضمن أخطاء في صف المثلث بزاوية90°؛ يعتمد المحاكي الهندسة الصحيحة بدل القيم الخاطئة."
+      ]
+    },
+    {
+      "id": "roughness",
+      "titleArabic": "تشيزي وهورتون للخشونة المكافئة",
+      "references": [
+        {
+          "sourceId": "3",
+          "bookId": "ce341-3",
+          "filename": "3. CE341 Uniform Flow.pdf",
+          "pages": [
+            8,
+            10,
+            12,
+            13
+          ],
+          "lessonIndices": [
+            3,
+            4
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": []
+        },
+        {
+          "sourceId": "3-sultan",
+          "bookId": "ce341-3-sultan",
+          "filename": "3. CE341 Uniform Flow-Sultan-sa.pdf",
+          "pages": [
+            8,
+            10,
+            12,
+            13
+          ],
+          "lessonIndices": [
+            3,
+            4
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "V=C\\sqrt{RS_0},\\quad C=R^{1/6}/n",
+        "n_{eq}=\\left(\\frac{\\sum_i P_i n_i^{3/2}}{\\sum_i P_i}\\right)^{2/3}"
+      ],
+      "assumptionsArabic": [
+        "يفترض هورتون تساوي متوسط سرعة كل جزء مع متوسط سرعة المقطع كله.",
+        "Pi أطوال حدود بالمتر، وni قيم ماننج متوافقة؛ C في SI بوحدةm^(1/2)/s."
+      ],
+      "numericalScopeArabic": [
+        "تحويل تشيزي/ماننج، وحساب n المكافئ من قائمة أطوال وخشونات."
+      ],
+      "qualitativeScopeArabic": [
+        "طبيعة خشونة الحدود وحدود فرض تجانس السرعة."
+      ],
+      "notesArabic": []
+    },
+    {
+      "id": "gvf",
+      "titleArabic": "منحنى الجريان المتغير تدريجيًا",
+      "references": [
+        {
+          "sourceId": "4",
+          "bookId": "ce341-4",
+          "filename": "4. CE341 Gradually Varied Flow.pdf",
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "lessonIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "4-ex4-1"
+          ],
+          "figureIds": [
+            "4-figure-M1",
+            "4-figure-M2",
+            "4-figure-M3",
+            "4-figure-S1",
+            "4-figure-S2",
+            "4-figure-S3",
+            "4-figure-C1",
+            "4-figure-C3",
+            "4-figure-H2",
+            "4-figure-H3",
+            "4-figure-A2",
+            "4-figure-A3",
+            "4-figure-figure4-6-a",
+            "4-figure-figure4-6-b",
+            "4-figure-figure4-6-c",
+            "4-figure-figure4-6-d",
+            "4-figure-figure4-6-e",
+            "4-figure-figure4-6-f",
+            "4-figure-figure4-6-g",
+            "4-figure-figure4-6-h",
+            "4-figure-figure4-4-a",
+            "4-figure-figure4-4-b",
+            "4-figure-figure4-4-c",
+            "4-figure-figure4-4-d",
+            "4-figure-figure4-4-e",
+            "4-figure-figure4-4-f",
+            "4-figure-figure4-4-g",
+            "4-figure-figure4-4-h",
+            "4-figure-figure4-4-i",
+            "4-figure-direct-step-h2-s2"
+          ]
+        },
+        {
+          "sourceId": "4-sultan",
+          "bookId": "ce341-4-sultan",
+          "filename": "4. CE341 Gradually Varied Flow-Sultan-sa.pdf",
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "lessonIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "4-sultan-ex4-1"
+          ],
+          "figureIds": [
+            "4-sultan-figure-M1",
+            "4-sultan-figure-M2",
+            "4-sultan-figure-M3",
+            "4-sultan-figure-S1",
+            "4-sultan-figure-S2",
+            "4-sultan-figure-S3",
+            "4-sultan-figure-C1",
+            "4-sultan-figure-C3",
+            "4-sultan-figure-H2",
+            "4-sultan-figure-H3",
+            "4-sultan-figure-A2",
+            "4-sultan-figure-A3",
+            "4-sultan-figure-figure4-6-a",
+            "4-sultan-figure-figure4-6-b",
+            "4-sultan-figure-figure4-6-c",
+            "4-sultan-figure-figure4-6-d",
+            "4-sultan-figure-figure4-6-e",
+            "4-sultan-figure-figure4-6-f",
+            "4-sultan-figure-figure4-6-g",
+            "4-sultan-figure-figure4-6-h",
+            "4-sultan-figure-figure4-4-a",
+            "4-sultan-figure-figure4-4-b",
+            "4-sultan-figure-figure4-4-c",
+            "4-sultan-figure-figure4-4-d",
+            "4-sultan-figure-figure4-4-e",
+            "4-sultan-figure-figure4-4-f",
+            "4-sultan-figure-figure4-4-g",
+            "4-sultan-figure-figure4-4-h",
+            "4-sultan-figure-figure4-4-i"
+          ]
+        }
+      ],
+      "formulas": [
+        "\\frac{dy}{dx}=\\frac{S_0-S_f}{1-Q^2T/(gA^3)}",
+        "S_f=\\frac{n^2Q^2}{A^2R^{4/3}}",
+        "\\Delta L=\\frac{E_2-E_1}{S_0-(S_{f1}+S_{f2})/2}"
+      ],
+      "assumptionsArabic": [
+        "جريان مستقر ومنشوري وميل صغير وضغط هيدروستاتيكي وα=1.",
+        "x موجب باتجاه الجريان. يبدأ تكامل الفرع دون الحرج من شرط مصب مناسب، والفرع فوق الحرج من شرط منبع مناسب.",
+        "يتوقف الحل قبل Fr=1، ولا يعبر قفزة هيدروليكية أو منطقة انعطاف شديد."
+      ],
+      "numericalScopeArabic": [
+        "yn وyc والمشتقة المحلية والتصنيف، وتكامل عددي على المجال الذي تبقى فيه الفرضيات صالحة."
+      ],
+      "qualitativeScopeArabic": [
+        "منحنيات M/S/C/H/A وحالات التحكم والبوابات وتغير الميل في الصور الأصلية."
+      ],
+      "notesArabic": [
+        "RK4 طريقة تنفيذ عددية مضافة للمعادلة المطبوعة، ولا ينسب اسمها إلى المصدر.",
+        "الخطوة المباشرة موجودة في النسخة الأصلية ص26–27، وليست ضمن نسخة Sultan.",
+        "عند التوقف قرب الحرج يعرض آخر جزء صالح وسبب التوقف، ولا تمدد بقية المنحنى بوصفها حلًا."
+      ]
+    },
+    {
+      "id": "jump",
+      "titleArabic": "القفزة الهيدروليكية",
+      "references": [
+        {
+          "sourceId": "5",
+          "bookId": "ce341-5",
+          "filename": "5. CE341Rapidly Varied Flow – Hydraulic Jump.pdf",
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "lessonIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "5-ex6-1",
+            "5-ex6-2",
+            "5-ex6-3",
+            "5-chute-jump-p18",
+            "5-ex6-3-downstream-followup"
+          ],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "Fr_1=\\frac{q}{\\sqrt{gy_1^3}},\\quad \\frac{y_2}{y_1}=\\frac{\\sqrt{1+8Fr_1^2}-1}{2}",
+        "E_L=\\frac{(y_2-y_1)^3}{4y_1y_2},\\quad V_i=q/y_i",
+        "q^2=\\frac{g y_1y_2(y_1+y_2)}2,\\quad L_j\\approx6.9(y_2-y_1)"
+      ],
+      "assumptionsArabic": [
+        "قناة أفقية مستطيلة وβ1=β2=1، مع إهمال الاحتكاك عبر القفزة.",
+        "يلزم Fr1>1 وy2>y1 للقفزة الكلاسيكية."
+      ],
+      "numericalScopeArabic": [
+        "الأعماق والتصريف الوحدي والفقد وفرود والارتفاع والتصنيف؛ الطول تقدير تجريبي."
+      ],
+      "qualitativeScopeArabic": [
+        "الرولر والتبديد والاستقرار وحدود صلاحية نموذج GVF."
+      ],
+      "notesArabic": [
+        "وحدة Q في تمرين المزلق ص18 مطبوعة ft²/min، وهي معيبة للتصريف الحجمي؛ لا يفترض ناتج أصلي قبل تصحيح الوحدة."
+      ]
+    },
+    {
+      "id": "rainfall",
+      "titleArabic": "توزيع المطر على الحوض",
+      "references": [
+        {
+          "sourceId": "7",
+          "bookId": "ce341-7",
+          "filename": "7. CE341 SWH - Rainfall-1.pdf",
+          "pages": [
+            11,
+            12,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "lessonIndices": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            8
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "7-ex2-4",
+            "7-ex2-5",
+            "7-ex2-6"
+          ],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "\\bar P=\\frac{\\sum_i P_iA_i}{\\sum_i A_i},\\quad \\sum_i w_i=1",
+        "\\bar P_{\\mathrm{isohyet}}=\\frac{\\sum_j a_j(P_j+P_{j+1})/2}{A}",
+        "i_j=\\Delta P_j/\\Delta t_j,\\quad P=\\sum i_j\\Delta t_j",
+        "\\bar P_t=(P_{t-1}+P_t+P_{t+1})/3"
+      ],
+      "assumptionsArabic": [
+        "توحد وحدات المطر، وتكون المساحات موجبة أو الأوزان معلنة ومجموعها1.",
+        "ثيسن يمثل كل خلية بقياس أقرب محطة، ويحتاج حدود الحوض هندسيًا."
+      ],
+      "numericalScopeArabic": [
+        "المتوسط الحسابي والمساحي، وثيسن من القص الهندسي، وأحزمة تساوي المطر والهيتوغراف والمتوسط المتحرك."
+      ],
+      "qualitativeScopeArabic": [
+        "أدوات قياس المطر وحدود الحوض والفرق بين الشدة والعمق."
+      ],
+      "notesArabic": [
+        "الحوض المستطيل العام أداة تعليمية؛ مثال المصدر يتناول حوضًا دائريًا. لا توصف أوزان ثابتة بأنها مشتقة من الإحداثيات.",
+        "المتوسط المتحرك المركزي لا يخمن القيم الطرفية عند غياب الجيران."
+      ]
+    },
+    {
+      "id": "frequency",
+      "titleArabic": "شبكة المطر وفترة العودة والمخاطرة",
+      "references": [
+        {
+          "sourceId": "7",
+          "bookId": "ce341-7",
+          "filename": "7. CE341 SWH - Rainfall-1.pdf",
+          "pages": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "lessonIndices": [
+            4,
+            9,
+            10,
+            11
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "7-ex2-1",
+            "7-ex1-return-period"
+          ],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "C_v=100s/\\bar P,\\quad N_{req}=\\left(C_v/\\varepsilon\\right)^2",
+        "p=m/(N+1),\\quad T=(N+1)/m",
+        "R_n=1-(1-1/T)^n",
+        "i=\\frac{KT^x}{(D+a)^n}"
+      ],
+      "assumptionsArabic": [
+        "يستخدم انحراف العينة مقام N−1، ويقرب عدد المقاييس المطلوب إلى أعلى.",
+        "تكتب ε وCv كلتاهما بالمئة أو كلتاهما كسرًا متوافقًا.",
+        "احتمال المخاطرة يفترض استقلال السنوات وثبات التوزيع."
+      ],
+      "numericalScopeArabic": [
+        "عدد المحطات والرتب وفترة العودة والمخاطرة؛ IDF مشروط بمعاملات معايرة ووحدات معلومة."
+      ],
+      "qualitativeScopeArabic": [
+        "معنى التجاوز وحدود السجل القصير والربط بين الشدة والمدة والتكرار."
+      ],
+      "notesArabic": [
+        "مثال المصدر يستخدم رتبة المنافسة عند التعادل: 3,3 ثم5، و6,6 ثم8.",
+        "لمطر6cm: N=10 وm=6، فتكون T=11/6 والخطر خلال10سنوات 0.9996234928814165؛ الرقم المطبوع≈0.998 غير مطابق للصيغة.",
+        "لا تفترض K وx وa وn أو مدينة لمعادلة IDF غير معايرة."
+      ]
+    },
+    {
+      "id": "losses",
+      "titleArabic": "فواقد العاصفة ومؤشرا فاي وW",
+      "references": [
+        {
+          "sourceId": "8",
+          "bookId": "ce341-8",
+          "filename": "8. CE341 SWH Runoff-1.pdf",
+          "pages": [
+            2,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "lessonIndices": [
+            0,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "8-ex-storm-phi-w"
+          ],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "P=\\sum i_j\\Delta t_j,\\quad R=\\sum\\max(i_j-\\Phi,0)\\Delta t_j",
+        "W=(P-R-I_a)/t_e",
+        "f=\\min(i,f_p)"
+      ],
+      "assumptionsArabic": [
+        "فاي معدل فواقد مكافئ ثابت وليس منحنى سعة تسرب حقيقيًا.",
+        "توحد مدد الفترات، ولا يتجاوز R إجمالي P ضمن هذا النموذج.",
+        "W يحتاج Ia ومدة الحسابte؛ لا يستنتج من الهيتوغراف وR وحدهما دون تعريف المدة."
+      ],
+      "numericalScopeArabic": [
+        "حل Φ أو R من الهيتوغراف، وحساب W من P وR وIa وte المحددة."
+      ],
+      "qualitativeScopeArabic": [
+        "الفرق بين سعة التسرب ومعدله الفعلي، وقياس الحلقة المزدوجة."
+      ],
+      "notesArabic": [
+        "ص16 يعرف te بمدة تجاوز الشدة لمؤشرW، لكن المثال ص20 يستخدم العاصفة كاملة3h وIa=0؛ يصرح بهذا الاختيار عند إعادة المثال.",
+        "في مثال المادة: الشدات [14,34,48,32,20,12]mm/h، ومدة كل فترة0.5h؛ P=80mm وR=34mm وΦ=16.5mm/h وW وفق3h يساوي15.333333mm/h."
+      ],
+      "recommendedUnits": {
+        "rainIntensity": "mm/hour",
+        "duration": "hour",
+        "P": "mm",
+        "R": "mm",
+        "initialLoss": "mm",
+        "phi": "mm/hour",
+        "W": "mm/hour"
+      }
+    },
+    {
+      "id": "evaporation",
+      "titleArabic": "التبخر والتبخر-النتح",
+      "references": [
+        {
+          "sourceId": "8",
+          "bookId": "ce341-8",
+          "filename": "8. CE341 SWH Runoff-1.pdf",
+          "pages": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "lessonIndices": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "E_{lake}=C_pE_{pan}",
+        "ET=P+I-R-D-\\Delta S",
+        "ET_{BC,cm}=2.54KF,\\quad F=\\sum_{months}P_h\\bar T_F/100",
+        "PET_{TW,cm}=1.6L_a(10\\bar T_C/I_t)^a",
+        "I_t=\\sum_{12}(\\bar T_C/5)^{1.514},\\quad a=6.75\\times10^{-7}I_t^3-7.71\\times10^{-5}I_t^2+1.792\\times10^{-2}I_t+0.49239"
+      ],
+      "assumptionsArabic": [
+        "معامل الحوض Cp مدخل خاص بالموقع والفترة، ولا يعمم رقم واحد لكل الحالات.",
+        "صيغة Blaney–Criddle المطبوعة تستخدم°F وPh كنسبة مئوية من ساعات نهار السنة، وK معاملًا تجريبيًا؛ الناتجcm لموسم المحصول.",
+        "Thornthwaite يستخدم°C و12 حرارة شهرية ومعامل تعديلLa لأيام الشهر وطول النهار؛ يجب تعريف حدود T≤0 وI=0."
+      ],
+      "numericalScopeArabic": [
+        "معامل الحوض وموازنة الليسيميتر، والصيغ التجريبية المطبوعة عند اكتمال المدخلات والوحدات."
+      ],
+      "qualitativeScopeArabic": [
+        "PET مقابل AET، وطرق موازنة الطاقة وانتقال الكتلة."
+      ],
+      "notesArabic": [
+        "Meyer وRohwer وPenman مذكورة بالأسماء دون معادلات كاملة في الصفحات المتاحة؛ تبقى قراءات ولا تستكمل بمعاملات مخترعة.",
+        "La وجداول النهار وK للمحاصيل تحتاج مدخلات معلومة، ولا تفترض جداول موقع غير محدد."
+      ]
+    },
+    {
+      "id": "budget",
+      "titleArabic": "الموازنة المائية والدورة والاستدامة",
+      "references": [
+        {
+          "sourceId": "0",
+          "bookId": "ce341-0",
+          "filename": "0. CE341 WRE Course details_.pdf",
+          "pages": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "lessonIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "kind": "course-reading-and-example",
+          "exampleIds": [
+            "0-ex2-5-1",
+            "0-hw1-2-2-9",
+            "0-hw1-2-2-10",
+            "0-hw1-carbon-footprint",
+            "0-hw1-mostadam-report"
+          ],
+          "figureIds": []
+        },
+        {
+          "sourceId": "7",
+          "bookId": "ce341-7",
+          "filename": "7. CE341 SWH - Rainfall-1.pdf",
+          "pages": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "lessonIndices": [
+            0,
+            1,
+            2
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "7-ex1-1",
+            "7-ex1-2"
+          ],
+          "figureIds": []
+        },
+        {
+          "sourceId": "8",
+          "bookId": "ce341-8",
+          "filename": "8. CE341 SWH Runoff-1.pdf",
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "lessonIndices": [
+            3
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "\\Delta S=P-R-G-E-T",
+        "\\Delta V=(Q_{in}-Q_{out})\\Delta t+(P-E)A",
+        "V_{rain}=P A"
+      ],
+      "assumptionsArabic": [
+        "تكتب جميع الحدود أحجامًا للفترة نفسها، أو أعماقًا مكافئة على المساحة نفسها.",
+        "G في معادلة المصدر خسارة إلى خارج النظام؛ إذا استخدم Gnet موجبًا للداخل فإشارته موجبة في الميزانية."
+      ],
+      "numericalScopeArabic": [
+        "تغير التخزين أو منسوب البحيرة أو مجهول واحد في الميزانية، وحجم المطر بعد تحويل الوحدات."
+      ],
+      "qualitativeScopeArabic": [
+        "الدورة والموارد والاستدامة والجفاف والبصمات والتكليفات المفتوحة."
+      ],
+      "notesArabic": [
+        "المحاضرة0 تتضمن مفاهيم وبيانات موارد مؤرخة؛ لا يحول كل نص فيها إلى نموذج عددي.",
+        "البصمات المائية والكربونية وتقريرMostadam تكليفات قراءة وجمع بيانات، ولا يفترض رقم خاص بالطالب."
+      ],
+      "recommendedUnits": {
+        "P": "mm/period",
+        "E": "mm/period",
+        "area": "km^2",
+        "Q": "m^3/s",
+        "duration": "day",
+        "deltaV": "m^3",
+        "deltaH": "m"
+      }
+    },
+    {
+      "id": "darcy",
+      "titleArabic": "دارسي والرأس وسرعة المسام",
+      "references": [
+        {
+          "sourceId": "9",
+          "bookId": "ce341-9",
+          "filename": "9. CE341 Groundwater A.pdf",
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "lessonIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": []
+        },
+        {
+          "sourceId": "10",
+          "bookId": "ce341-10",
+          "filename": "10. CE341 Groundwater B.pdf",
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            19
+          ],
+          "lessonIndices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "H=z+p/(\\rho g)",
+        "Q=-KA\\,dh/dL,\\quad |Q|=KA|\\Delta h|/L",
+        "v_D=Q/A,\\quad v_s=v_D/n_e,\\quad t=L/|v_s|",
+        "T=Kb"
+      ],
+      "assumptionsArabic": [
+        "جريان مشبع صفحي في وسط متجانس ثابت الخواص؛ تعبر إشارة فرق الرأس عن اتجاه الحركة.",
+        "سرعة دارسي على المساحة الكلية، وسرعة المسام تقسم على المسامية الفعالة المحددة."
+      ],
+      "numericalScopeArabic": [
+        "التصريف والميل وسرعة دارسي وسرعة المسام وزمن انتقال تقريبي والنقلية."
+      ],
+      "qualitativeScopeArabic": [
+        "الخزانات المحصورة وغير المحصورة والمعلقة والمتسربة، والمجاري الكاسبة والفاقدة."
+      ],
+      "notesArabic": [
+        "سرعة المسام ليست نموذج انتشار ملوثات؛ لا يتضمن هذا الحساب تشتتًا أو تفاعلات كيميائية."
+      ],
+      "recommendedUnits": {
+        "K": "m/day",
+        "A": "m^2",
+        "deltaH": "m",
+        "L": "m",
+        "Q": "m^3/day",
+        "seepageVelocity": "m/day",
+        "travelTime": "day"
+      }
+    },
+    {
+      "id": "storage",
+      "titleArabic": "المسامية والعطاء ومعامل التخزين",
+      "references": [
+        {
+          "sourceId": "9",
+          "bookId": "ce341-9",
+          "filename": "9. CE341 Groundwater A.pdf",
+          "pages": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "lessonIndices": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": []
+        },
+        {
+          "sourceId": "10",
+          "bookId": "ce341-10",
+          "filename": "10. CE341 Groundwater B.pdf",
+          "pages": [
+            2,
+            3,
+            8,
+            9
+          ],
+          "lessonIndices": [
+            0,
+            2
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "n=V_{void}/V_{bulk},\\quad n=S_y+S_r",
+        "S=bS_s,\\quad \\Delta V=SA\\Delta h",
+        "\\Delta V_{unconfined}\\approx S_yA\\Delta h"
+      ],
+      "assumptionsArabic": [
+        "n وSy وSr كسور من0 إلى1؛ لا تجمع نسبة مئوية مع كسر دون تحويل.",
+        "Ss بوحدة1/m، وb وΔh بالمتر، وA بالمتر المربع.",
+        "Δh مقدار هبوط عند حساب الماء المتحرر؛ ارتفاع الرأس يعكس اتجاه تغير المخزون."
+      ],
+      "numericalScopeArabic": [
+        "المسامية وجزآها، ومعامل التخزين وحجم الماء المتحرر حسب نوع الخزان."
+      ],
+      "qualitativeScopeArabic": [
+        "التحرر المرن في المحصور مقابل تصريف المسام في غير المحصور."
+      ],
+      "notesArabic": []
+    },
+    {
+      "id": "well",
+      "titleArabic": "بئر الضخ وثيم",
+      "references": [
+        {
+          "sourceId": "10",
+          "bookId": "ce341-10",
+          "filename": "10. CE341 Groundwater B.pdf",
+          "pages": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "lessonIndices": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "10-ex-unconfined-well",
+            "10-ex-confined-well"
+          ],
+          "figureIds": []
+        },
+        {
+          "sourceId": "9",
+          "bookId": "ce341-9",
+          "filename": "9. CE341 Groundwater A.pdf",
+          "pages": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "lessonIndices": [
+            4,
+            5
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "Q=\\frac{2\\pi Kb(h_2-h_1)}{\\ln(r_2/r_1)}",
+        "Q=\\frac{\\pi K(h_2^2-h_1^2)}{\\ln(r_2/r_1)}",
+        "s(r)=\\frac{Q\\ln(R/r)}{2\\pi Kb}"
+      ],
+      "assumptionsArabic": [
+        "حالة مستقرة وخزان متجانس متساوي الخواص واختراق كامل للبئر، مع فرض دوبوي حيث يلزم.",
+        "r2>r1>0؛ يقاس رأس غير المحصور فوق القاعدة غير المنفذة.",
+        "b ثابت في المحصور؛ لا يسمح الحل برأس أو سمك مشبع سالب."
+      ],
+      "numericalScopeArabic": [
+        "حل Q أوK أو رأس مجهول بعلاقاتي ثيم، ورسم هبوط مستقر ضمن حد الرأس المحدد."
+      ],
+      "qualitativeScopeArabic": [
+        "مخروط الهبوط والرأس البيزومتري والبئر المتدفق."
+      ],
+      "notesArabic": [
+        "حل ثيم ليس حلًا عابرًا؛ لا يستنتج منه زمن بدء الضخ أو حلTheis.",
+        "في المثال غير المحصور عدم اتساق لنصف قطر البئر؛ يعتمد rw=d/2 من المعطى الموثق مع توضيح التصحيح."
+      ],
+      "recommendedUnits": {
+        "K": "m/day",
+        "r": "m",
+        "h": "m",
+        "b": "m",
+        "Q": "m^3/day"
+      }
+    },
+    {
+      "id": "wellfield",
+      "titleArabic": "تراكب هبوط عدة آبار",
+      "references": [
+        {
+          "sourceId": "10",
+          "bookId": "ce341-10",
+          "filename": "10. CE341 Groundwater B.pdf",
+          "pages": [
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "lessonIndices": [
+            7,
+            8
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "s_{total}(x)=\\sum_j\\frac{Q_j}{2\\pi Kb}\\ln(R_j/r_j(x))"
+      ],
+      "assumptionsArabic": [
+        "تراكب خطي في خزان محصور متجانس بنفس K وb، ضمن حالة مستقرة.",
+        "يلزم تعريف Ri كحد رأس مرجعي لكل بئر.",
+        "لا يقيم الحل عند r=0، ويستخدم نصف قطر البئر في النقاط الواقعة داخله."
+      ],
+      "numericalScopeArabic": [
+        "خريطة هبوط تجمع مساهمات آبار محصورة ضمن الحدود المعلنة."
+      ],
+      "qualitativeScopeArabic": [
+        "التداخل وإشارات آبار الضخ والحقن."
+      ],
+      "notesArabic": [
+        "لا تجمع هبوط h بهذه الصيغة في الخزان غير المحصور؛ العلاقة الأساسية هناك تتعلق بـh².",
+        "لـr>R تحدد منطقة صلاحية النموذج؛ وإذا فرض صفرًا خارج نصف قطر التأثير يذكر أنه قطع تعليمي للنموذج."
+      ],
+      "recommendedUnits": {
+        "K": "m/day",
+        "r": "m",
+        "h": "m",
+        "b": "m",
+        "Q": "m^3/day"
+      }
+    },
+    {
+      "id": "similarity",
+      "titleArabic": "التشابه الهندسي والديناميكي",
+      "references": [
+        {
+          "sourceId": "6",
+          "bookId": "ce341-6",
+          "filename": "6. CE341 Dimensional Analyis-n.pdf",
+          "pages": [
+            8,
+            9,
+            10,
+            26,
+            27,
+            28,
+            40,
+            41
+          ],
+          "lessonIndices": [
+            6,
+            10,
+            11
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "6-re-verification-p8",
+            "6-ex5-1",
+            "6-ex5-2"
+          ],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "\\lambda_L=L_m/L_p,\\quad \\lambda_V=V_m/V_p,\\quad \\lambda_T=\\lambda_L/\\lambda_V",
+        "Fr_m=Fr_p\\Rightarrow\\lambda_V=\\sqrt{\\lambda_L}",
+        "Re_m=Re_p\\Rightarrow\\lambda_V=(\\nu_m/\\nu_p)/\\lambda_L",
+        "\\lambda_Q=\\lambda_V\\lambda_L^2,\\quad\\lambda_F=\\lambda_\\rho\\lambda_V^2\\lambda_L^2"
+      ],
+      "assumptionsArabic": [
+        "تعرف النسبة صراحة في الشاشة؛ الصيغ هنا بالنموذج÷الأصل.",
+        "تشابه فرود عند هيمنة الجاذبية والعطالة؛ وتشابه رينولدز يتعلق بالعطالة واللزوجة.",
+        "اختيار مقياس الطول لا يضمن تطابق كل المعاملات اللابعدية تلقائيًا."
+      ],
+      "numericalScopeArabic": [
+        "نسب السرعة والزمن والتصريف والقوة من شرط التشابه وخواص المائع."
+      ],
+      "qualitativeScopeArabic": [
+        "التشابه الهندسي والحركي والديناميكي وحدود اللزوجة والتوتر السطحي."
+      ],
+      "notesArabic": [
+        "بعض دروس المصدر تكتب الأصل÷النموذج، بينما المختبر القديم بالموقع كتب العكس؛ يجب ألا يخلط الاتفاقان."
+      ]
+    },
+    {
+      "id": "dimensions",
+      "titleArabic": "التحليل البعدي ومعاملات المضخة والأنبوب والكابولي",
+      "references": [
+        {
+          "sourceId": "6",
+          "bookId": "ce341-6",
+          "filename": "6. CE341 Dimensional Analyis-n.pdf",
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ],
+          "lessonIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "kind": "formula-and-reading",
+          "exampleIds": [
+            "6-homogeneity-p17",
+            "6-ex5-2",
+            "6-ex5-3",
+            "6-ex5-4",
+            "6-ex5-5"
+          ],
+          "figureIds": []
+        }
+      ],
+      "formulas": [
+        "Re=\\rho VL/\\mu,\\quad Fr=V/\\sqrt{gL},\\quad C_F=F/(\\rho V^2L^2)",
+        "C_P=P/(\\rho\\Omega^3D^5),\\quad C_Q=Q/(\\Omega D^3),\\quad \\Pi_3=\\mu/(\\rho\\Omega D^2)",
+        "Q\\mu/(R^4|dp/dx|)=C",
+        "\\delta/L=f(P/(EL^2),I/L^4),\\quad k=n-j"
+      ],
+      "assumptionsArabic": [
+        "المجموعات بلا أبعاد عندما تكون الوحدات متوافقة.",
+        "Ω معدل دوران بتعريف ثابت في المعاملات؛ لا يخلطRPM معrad/s دون تحويل.",
+        "j رتبة مصفوفة الأبعاد وليست دائمًا ثلاثة أو مجرد عدد الرموز الأساسية."
+      ],
+      "numericalScopeArabic": [
+        "Re وFr ومعاملات القوة والمضخة والمجموعات المعروفة، أو فحص أبعاد علاقات محددة."
+      ],
+      "qualitativeScopeArabic": [
+        "باكنغهام واختيار المتغيرات المكررة والتجانس وأبعاد الثوابت."
+      ],
+      "notesArabic": [
+        "معامل اللزوجة في مثال المضخة هو مقلوب رينولدز μ/(ρΩD²)، لاRe نفسه.",
+        "التحليل البعدي وحده لا يعطي منحنى أداء المضخة أو ثابت الأنبوب أو دالة هبوط الكابولي.",
+        "مثال الأنبوب ينسب−π/8 إلى نظرية الجريان الصفحي. حساب Q العددي يحتاج إعلان فرضPoiseuille.",
+        "العلاقة δ=PL³/(3EI) تحتاج نظرية الكمرة وفروضها، ولا تستنتج من التحليل البعدي وحده."
+      ]
+    }
+  ],
+  "lessonCoverage": [
+    {
+      "bookId": "ce341-0",
+      "sourceId": "0",
+      "lessonIndex": 0,
+      "titleArabic": "ما الذي يصممه مهندس الموارد المائية؟",
+      "moduleId": "budget",
+      "pages": [
+        5
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-0",
+      "sourceId": "0",
+      "lessonIndex": 1,
+      "titleArabic": "الهيدرولوجيا: حركة الماء وتوزيعه ونوعيته",
+      "moduleId": "budget",
+      "pages": [
+        6,
+        7
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-0",
+      "sourceId": "0",
+      "lessonIndex": 2,
+      "titleArabic": "أين يُخزّن ماء الأرض؟",
+      "moduleId": "budget",
+      "pages": [
+        8,
+        9
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-0",
+      "sourceId": "0",
+      "lessonIndex": 3,
+      "titleArabic": "الدورة المائية تربط السطح بالمياه الجوفية",
+      "moduleId": "budget",
+      "pages": [
+        10,
+        11
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-0",
+      "sourceId": "0",
+      "lessonIndex": 4,
+      "titleArabic": "موارد الماء في السعودية: اقرأ النوع قبل الرقم",
+      "moduleId": "budget",
+      "pages": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-0",
+      "sourceId": "0",
+      "lessonIndex": 5,
+      "titleArabic": "الاستدامة: تلبية الطلب دون تدهور النظام",
+      "moduleId": "budget",
+      "pages": [
+        25,
+        26,
+        29,
+        30
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-0",
+      "sourceId": "0",
+      "lessonIndex": 6,
+      "titleArabic": "المناخ والبصمة: كيف تربط الفكرة بسلوك قابل للقياس؟",
+      "moduleId": "budget",
+      "pages": [
+        27,
+        28,
+        31
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-1",
+      "sourceId": "1",
+      "lessonIndex": 0,
+      "titleArabic": "ما الذي يجعل الجريان مفتوحًا؟",
+      "moduleId": "section",
+      "pages": [
+        2,
+        3
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-1",
+      "sourceId": "1",
+      "lessonIndex": 1,
+      "titleArabic": "الهندسة والحدود: تصنيفان مختلفان",
+      "moduleId": "section",
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-1",
+      "sourceId": "1",
+      "lessonIndex": 2,
+      "titleArabic": "منتظم أم مستقر؟ افصل المكان عن الزمن",
+      "moduleId": "section",
+      "pages": [
+        7,
+        8,
+        9
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-1",
+      "sourceId": "1",
+      "lessonIndex": 3,
+      "titleArabic": "سرعة المقطع ليست سرعة نقطة واحدة",
+      "moduleId": "energy",
+      "pages": [
+        11,
+        12,
+        13
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-1",
+      "sourceId": "1",
+      "lessonIndex": 4,
+      "titleArabic": "لماذا نصحّح الطاقة والزخم؟",
+      "moduleId": "energy",
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-1",
+      "sourceId": "1",
+      "lessonIndex": 5,
+      "titleArabic": "الضغط والميل: انتبه إلى اتجاه قياس العمق",
+      "moduleId": "energy",
+      "pages": [
+        17,
+        18,
+        19
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-1",
+      "sourceId": "1",
+      "lessonIndex": 6,
+      "titleArabic": "الاستمرارية والطاقة: ما الذي يُحفظ؟",
+      "moduleId": "transition",
+      "pages": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-1",
+      "sourceId": "1",
+      "lessonIndex": 7,
+      "titleArabic": "الزخم وقوة البوابة: ارسم حجم السيطرة",
+      "moduleId": "momentum",
+      "pages": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-2",
+      "sourceId": "2",
+      "lessonIndex": 0,
+      "titleArabic": "رأس الطاقة من قاع القناة",
+      "moduleId": "energy",
+      "pages": [
+        2,
+        3
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-2",
+      "sourceId": "2",
+      "lessonIndex": 1,
+      "titleArabic": "العمقان البديلان ومنحنى الطاقة",
+      "moduleId": "energy",
+      "pages": [
+        4,
+        9,
+        11
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-2",
+      "sourceId": "2",
+      "lessonIndex": 2,
+      "titleArabic": "اشتقاق الشرط الحرج",
+      "moduleId": "energy",
+      "pages": [
+        6,
+        7
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-2",
+      "sourceId": "2",
+      "lessonIndex": 3,
+      "titleArabic": "عدد فرود والانتقال بين الفرعين",
+      "moduleId": "energy",
+      "pages": [
+        7,
+        10,
+        11
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-2",
+      "sourceId": "2",
+      "lessonIndex": 4,
+      "titleArabic": "العمق الحرج للمستطيل",
+      "moduleId": "section",
+      "pages": [
+        13,
+        18
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-2",
+      "sourceId": "2",
+      "lessonIndex": 5,
+      "titleArabic": "المثلث وشبه المنحرف والدائرة",
+      "moduleId": "section",
+      "pages": [
+        14,
+        15,
+        16,
+        19
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-2",
+      "sourceId": "2",
+      "lessonIndex": 6,
+      "titleArabic": "عامل المقطع والتصريف الحرج",
+      "moduleId": "energy",
+      "pages": [
+        17,
+        19,
+        20
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-2",
+      "sourceId": "2",
+      "lessonIndex": 7,
+      "titleArabic": "الحدبة والاختناق",
+      "moduleId": "transition",
+      "pages": [
+        21,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3",
+      "sourceId": "3",
+      "lessonIndex": 0,
+      "titleArabic": "تمييز الجريان المنتظم",
+      "moduleId": "manning",
+      "pages": [
+        4
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3",
+      "sourceId": "3",
+      "lessonIndex": 1,
+      "titleArabic": "نصف القطر الهيدروليكي والقص",
+      "moduleId": "manning",
+      "pages": [
+        7,
+        8
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3",
+      "sourceId": "3",
+      "lessonIndex": 2,
+      "titleArabic": "ماننغ: الخشونة والميل",
+      "moduleId": "manning",
+      "pages": [
+        3,
+        9,
+        14
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3",
+      "sourceId": "3",
+      "lessonIndex": 3,
+      "titleArabic": "تشيزي ومقارنته بماننغ",
+      "moduleId": "roughness",
+      "pages": [
+        8,
+        10
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3",
+      "sourceId": "3",
+      "lessonIndex": 4,
+      "titleArabic": "هورتون للخشونة المكافئة",
+      "moduleId": "roughness",
+      "pages": [
+        12,
+        13
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3",
+      "sourceId": "3",
+      "lessonIndex": 5,
+      "titleArabic": "حل العمق العادي بالتكرار",
+      "moduleId": "manning",
+      "pages": [
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3",
+      "sourceId": "3",
+      "lessonIndex": 6,
+      "titleArabic": "المستطيل الكفؤ هيدروليكيًا",
+      "moduleId": "manning",
+      "pages": [
+        25,
+        26,
+        27
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3",
+      "sourceId": "3",
+      "lessonIndex": 7,
+      "titleArabic": "شبه المنحرف: ميل مفروض أم حر؟",
+      "moduleId": "manning",
+      "pages": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3-sultan",
+      "sourceId": "3-sultan",
+      "lessonIndex": 0,
+      "titleArabic": "تمييز الجريان المنتظم",
+      "moduleId": "manning",
+      "pages": [
+        4
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3-sultan",
+      "sourceId": "3-sultan",
+      "lessonIndex": 1,
+      "titleArabic": "نصف القطر الهيدروليكي والقص",
+      "moduleId": "manning",
+      "pages": [
+        7,
+        8
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3-sultan",
+      "sourceId": "3-sultan",
+      "lessonIndex": 2,
+      "titleArabic": "ماننغ: الخشونة والميل",
+      "moduleId": "manning",
+      "pages": [
+        3,
+        9,
+        14
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3-sultan",
+      "sourceId": "3-sultan",
+      "lessonIndex": 3,
+      "titleArabic": "تشيزي ومقارنته بماننغ",
+      "moduleId": "roughness",
+      "pages": [
+        8,
+        10
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3-sultan",
+      "sourceId": "3-sultan",
+      "lessonIndex": 4,
+      "titleArabic": "هورتون للخشونة المكافئة",
+      "moduleId": "roughness",
+      "pages": [
+        12,
+        13
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3-sultan",
+      "sourceId": "3-sultan",
+      "lessonIndex": 5,
+      "titleArabic": "حل العمق العادي بالتكرار",
+      "moduleId": "manning",
+      "pages": [
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3-sultan",
+      "sourceId": "3-sultan",
+      "lessonIndex": 6,
+      "titleArabic": "المستطيل الكفؤ هيدروليكيًا",
+      "moduleId": "manning",
+      "pages": [
+        25,
+        26,
+        27
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-3-sultan",
+      "sourceId": "3-sultan",
+      "lessonIndex": 7,
+      "titleArabic": "شبه المنحرف: ميل مفروض أم حر؟",
+      "moduleId": "manning",
+      "pages": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4",
+      "sourceId": "4",
+      "lessonIndex": 0,
+      "titleArabic": "تعريف الجريان المتدرج",
+      "moduleId": "gvf",
+      "pages": [
+        2
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4",
+      "sourceId": "4",
+      "lessonIndex": 1,
+      "titleArabic": "الضغط وميل الاحتكاك المحلي",
+      "moduleId": "gvf",
+      "pages": [
+        3,
+        4,
+        5
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4",
+      "sourceId": "4",
+      "lessonIndex": 2,
+      "titleArabic": "معادلة تغير العمق",
+      "moduleId": "gvf",
+      "pages": [
+        6,
+        7,
+        8,
+        13
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4",
+      "sourceId": "4",
+      "lessonIndex": 3,
+      "titleArabic": "تصنيف الميل بالعمقين",
+      "moduleId": "gvf",
+      "pages": [
+        9,
+        10,
+        11
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4",
+      "sourceId": "4",
+      "lessonIndex": 4,
+      "titleArabic": "المنطقة واسم المنحنى",
+      "moduleId": "gvf",
+      "pages": [
+        9,
+        11,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4",
+      "sourceId": "4",
+      "lessonIndex": 5,
+      "titleArabic": "السلوك قرب الأعماق الحدية",
+      "moduleId": "gvf",
+      "pages": [
+        3,
+        14
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4",
+      "sourceId": "4",
+      "lessonIndex": 6,
+      "titleArabic": "رسم المقاطع والتحولات",
+      "moduleId": "gvf",
+      "pages": [
+        24,
+        25
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4",
+      "sourceId": "4",
+      "lessonIndex": 7,
+      "titleArabic": "الخطوة المباشرة: من العمق إلى المسافة",
+      "moduleId": "gvf",
+      "pages": [
+        26,
+        27
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4-sultan",
+      "sourceId": "4-sultan",
+      "lessonIndex": 0,
+      "titleArabic": "تعريف الجريان المتدرج",
+      "moduleId": "gvf",
+      "pages": [
+        2
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4-sultan",
+      "sourceId": "4-sultan",
+      "lessonIndex": 1,
+      "titleArabic": "الضغط وميل الاحتكاك المحلي",
+      "moduleId": "gvf",
+      "pages": [
+        3,
+        4,
+        5
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4-sultan",
+      "sourceId": "4-sultan",
+      "lessonIndex": 2,
+      "titleArabic": "معادلة تغير العمق",
+      "moduleId": "gvf",
+      "pages": [
+        6,
+        7,
+        8,
+        13
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4-sultan",
+      "sourceId": "4-sultan",
+      "lessonIndex": 3,
+      "titleArabic": "تصنيف الميل بالعمقين",
+      "moduleId": "gvf",
+      "pages": [
+        9,
+        10,
+        11
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4-sultan",
+      "sourceId": "4-sultan",
+      "lessonIndex": 4,
+      "titleArabic": "المنطقة واسم المنحنى",
+      "moduleId": "gvf",
+      "pages": [
+        9,
+        11,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4-sultan",
+      "sourceId": "4-sultan",
+      "lessonIndex": 5,
+      "titleArabic": "السلوك قرب الأعماق الحدية",
+      "moduleId": "gvf",
+      "pages": [
+        3,
+        14
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-4-sultan",
+      "sourceId": "4-sultan",
+      "lessonIndex": 6,
+      "titleArabic": "رسم المقاطع والتحولات",
+      "moduleId": "gvf",
+      "pages": [
+        24,
+        25
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-5",
+      "sourceId": "5",
+      "lessonIndex": 0,
+      "titleArabic": "وظيفة القفزة الهيدروليكية",
+      "moduleId": "jump",
+      "pages": [
+        2,
+        3
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-5",
+      "sourceId": "5",
+      "lessonIndex": 1,
+      "titleArabic": "الزخم وحدود النموذج",
+      "moduleId": "jump",
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-5",
+      "sourceId": "5",
+      "lessonIndex": 2,
+      "titleArabic": "نسبة العمقين المتتاليين",
+      "moduleId": "jump",
+      "pages": [
+        6,
+        7
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-5",
+      "sourceId": "5",
+      "lessonIndex": 3,
+      "titleArabic": "حساب فقد الطاقة",
+      "moduleId": "jump",
+      "pages": [
+        8,
+        13
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-5",
+      "sourceId": "5",
+      "lessonIndex": 4,
+      "titleArabic": "المتموجة والضعيفة والمتذبذبة",
+      "moduleId": "jump",
+      "pages": [
+        9,
+        11,
+        13
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-5",
+      "sourceId": "5",
+      "lessonIndex": 5,
+      "titleArabic": "القفزة المستقرة والقوية",
+      "moduleId": "jump",
+      "pages": [
+        10,
+        11
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-5",
+      "sourceId": "5",
+      "lessonIndex": 6,
+      "titleArabic": "الارتفاع والطول كميتان مختلفتان",
+      "moduleId": "jump",
+      "pages": [
+        12,
+        13
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-5",
+      "sourceId": "5",
+      "lessonIndex": 7,
+      "titleArabic": "حل مسألة قفزة من البداية للنهاية",
+      "moduleId": "jump",
+      "pages": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-6",
+      "sourceId": "6",
+      "lessonIndex": 0,
+      "titleArabic": "لماذا نستخدم التحليل البعدي؟",
+      "moduleId": "dimensions",
+      "pages": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-6",
+      "sourceId": "6",
+      "lessonIndex": 1,
+      "titleArabic": "الأبعاد والوحدات: لا تخلط بينهما",
+      "moduleId": "dimensions",
+      "pages": [
+        3,
+        24,
+        34
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-6",
+      "sourceId": "6",
+      "lessonIndex": 2,
+      "titleArabic": "التجانس البعدي: اختبر كل حد",
+      "moduleId": "dimensions",
+      "pages": [
+        11,
+        17
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-6",
+      "sourceId": "6",
+      "lessonIndex": 3,
+      "titleArabic": "المتغيرات والمعاملات والثوابت النقية",
+      "moduleId": "dimensions",
+      "pages": [
+        11,
+        12,
+        13
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-6",
+      "sourceId": "6",
+      "lessonIndex": 4,
+      "titleArabic": "اختيار المتغيرات المكررة",
+      "moduleId": "dimensions",
+      "pages": [
+        14,
+        15,
+        16
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-6",
+      "sourceId": "6",
+      "lessonIndex": 5,
+      "titleArabic": "نظرية باكنغهام π: العدد والخطوات",
+      "moduleId": "dimensions",
+      "pages": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-6",
+      "sourceId": "6",
+      "lessonIndex": 6,
+      "titleArabic": "قوة جسم مغمور: من خمسة متغيرات إلى منحنى",
+      "moduleId": "dimensions",
+      "pages": [
+        4,
+        26,
+        27,
+        28
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-6",
+      "sourceId": "6",
+      "lessonIndex": 7,
+      "titleArabic": "المضخة: معاملات القدرة والتصريف والدوران",
+      "moduleId": "dimensions",
+      "pages": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-6",
+      "sourceId": "6",
+      "lessonIndex": 8,
+      "titleArabic": "جريان أنبوب بطيء: ما الذي لا يعطيه التحليل؟",
+      "moduleId": "dimensions",
+      "pages": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-6",
+      "sourceId": "6",
+      "lessonIndex": 9,
+      "titleArabic": "انحراف الكابولي: لماذا قد تكون الرتبة أصغر؟",
+      "moduleId": "dimensions",
+      "pages": [
+        37,
+        38,
+        39
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-6",
+      "sourceId": "6",
+      "lessonIndex": 10,
+      "titleArabic": "التشابه الهندسي والحركي",
+      "moduleId": "similarity",
+      "pages": [
+        40,
+        41
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-6",
+      "sourceId": "6",
+      "lessonIndex": 11,
+      "titleArabic": "التشابه الديناميكي: تطابق الشكل وحده لا يكفي",
+      "moduleId": "similarity",
+      "pages": [
+        40,
+        41
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-7",
+      "sourceId": "7",
+      "lessonIndex": 0,
+      "titleArabic": "الدورة الهيدرولوجية: انتقال وتخزين",
+      "moduleId": "budget",
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-7",
+      "sourceId": "7",
+      "lessonIndex": 1,
+      "titleArabic": "الحوض المائي وحدوده",
+      "moduleId": "rainfall",
+      "pages": [
+        11,
+        12
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-7",
+      "sourceId": "7",
+      "lessonIndex": 2,
+      "titleArabic": "ميزانية الماء وإشارة التغيّر",
+      "moduleId": "budget",
+      "pages": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-7",
+      "sourceId": "7",
+      "lessonIndex": 3,
+      "titleArabic": "عمق المطر وأدوات قياسه",
+      "moduleId": "rainfall",
+      "pages": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-7",
+      "sourceId": "7",
+      "lessonIndex": 4,
+      "titleArabic": "هل شبكة المقاييس كافية؟",
+      "moduleId": "frequency",
+      "pages": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-7",
+      "sourceId": "7",
+      "lessonIndex": 5,
+      "titleArabic": "من التراكمي إلى الهيتوغراف",
+      "moduleId": "rainfall",
+      "pages": [
+        32,
+        33,
+        34
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-7",
+      "sourceId": "7",
+      "lessonIndex": 6,
+      "titleArabic": "المتوسط المتحرك: رؤية الاتجاه",
+      "moduleId": "rainfall",
+      "pages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-7",
+      "sourceId": "7",
+      "lessonIndex": 7,
+      "titleArabic": "متوسط المطر المساحي وثيسن",
+      "moduleId": "rainfall",
+      "pages": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        46,
+        47,
+        48
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-7",
+      "sourceId": "7",
+      "lessonIndex": 8,
+      "titleArabic": "خطوط تساوي المطر: متوسط الأحزمة",
+      "moduleId": "rainfall",
+      "pages": [
+        44,
+        45,
+        49,
+        50
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-7",
+      "sourceId": "7",
+      "lessonIndex": 9,
+      "titleArabic": "فترة العودة واحتمال التجاوز",
+      "moduleId": "frequency",
+      "pages": [
+        51,
+        52,
+        55,
+        56
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-7",
+      "sourceId": "7",
+      "lessonIndex": 10,
+      "titleArabic": "قراءة منحنيات الشدة والمدة والتكرار",
+      "moduleId": "frequency",
+      "pages": [
+        53,
+        54
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-7",
+      "sourceId": "7",
+      "lessonIndex": 11,
+      "titleArabic": "مخاطر التجاوز خلال عمر المشروع",
+      "moduleId": "frequency",
+      "pages": [
+        55,
+        56
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-8",
+      "sourceId": "8",
+      "lessonIndex": 0,
+      "titleArabic": "لماذا لا يتحول المطر كله إلى جريان؟",
+      "moduleId": "losses",
+      "pages": [
+        2,
+        10
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-8",
+      "sourceId": "8",
+      "lessonIndex": 1,
+      "titleArabic": "التبخر ومعامل الحوض",
+      "moduleId": "evaporation",
+      "pages": [
+        3
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-8",
+      "sourceId": "8",
+      "lessonIndex": 2,
+      "titleArabic": "PET وAET: الطلب الممكن والواقع",
+      "moduleId": "evaporation",
+      "pages": [
+        4
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-8",
+      "sourceId": "8",
+      "lessonIndex": 3,
+      "titleArabic": "قياس التبخر-النتح بميزانية صغيرة",
+      "moduleId": "evaporation",
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-8",
+      "sourceId": "8",
+      "lessonIndex": 4,
+      "titleArabic": "الصيغ التجريبية: الوحدات قبل التعويض",
+      "moduleId": "evaporation",
+      "pages": [
+        8,
+        9
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-8",
+      "sourceId": "8",
+      "lessonIndex": 5,
+      "titleArabic": "سعة التسرّب ومعدله الفعلي",
+      "moduleId": "losses",
+      "pages": [
+        10,
+        11
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-8",
+      "sourceId": "8",
+      "lessonIndex": 6,
+      "titleArabic": "قياس التسرّب والحلقة المزدوجة",
+      "moduleId": "losses",
+      "pages": [
+        12,
+        13
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-8",
+      "sourceId": "8",
+      "lessonIndex": 7,
+      "titleArabic": "مؤشر Φ: المطر فوق خط الفواقد",
+      "moduleId": "losses",
+      "pages": [
+        14,
+        15
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-8",
+      "sourceId": "8",
+      "lessonIndex": 8,
+      "titleArabic": "حل Φ بالمحاولة والتحقق",
+      "moduleId": "losses",
+      "pages": [
+        17,
+        18,
+        19
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-8",
+      "sourceId": "8",
+      "lessonIndex": 9,
+      "titleArabic": "مؤشر W والفواقد الابتدائية",
+      "moduleId": "losses",
+      "pages": [
+        16,
+        20
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-9",
+      "sourceId": "9",
+      "lessonIndex": 0,
+      "titleArabic": "المجرى والخزان يتبادلان الماء",
+      "moduleId": "darcy",
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-9",
+      "sourceId": "9",
+      "lessonIndex": 1,
+      "titleArabic": "التهوية والتشبّع ومنسوب الماء",
+      "moduleId": "darcy",
+      "pages": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-9",
+      "sourceId": "9",
+      "lessonIndex": 2,
+      "titleArabic": "تخزين الماء يختلف عن نقله",
+      "moduleId": "darcy",
+      "pages": [
+        10,
+        11,
+        12
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-9",
+      "sourceId": "9",
+      "lessonIndex": 3,
+      "titleArabic": "الرأس البيزومتري واتجاه الحركة",
+      "moduleId": "darcy",
+      "pages": [
+        13,
+        14,
+        15
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-9",
+      "sourceId": "9",
+      "lessonIndex": 4,
+      "titleArabic": "الخزان غير المحصور",
+      "moduleId": "darcy",
+      "pages": [
+        16,
+        17,
+        18
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-9",
+      "sourceId": "9",
+      "lessonIndex": 5,
+      "titleArabic": "المحصور والبئر المتدفق",
+      "moduleId": "darcy",
+      "pages": [
+        19,
+        20
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-9",
+      "sourceId": "9",
+      "lessonIndex": 6,
+      "titleArabic": "المعلّق والمتسرّب",
+      "moduleId": "darcy",
+      "pages": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "coverageType": "reading-and-linked-concept"
+    },
+    {
+      "bookId": "ce341-9",
+      "sourceId": "9",
+      "lessonIndex": 7,
+      "titleArabic": "المسامية لا تضمن الإنتاجية",
+      "moduleId": "storage",
+      "pages": [
+        25,
+        26
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-9",
+      "sourceId": "9",
+      "lessonIndex": 8,
+      "titleArabic": "معامل التخزين والتخزين النوعي",
+      "moduleId": "storage",
+      "pages": [
+        27,
+        28
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-9",
+      "sourceId": "9",
+      "lessonIndex": 9,
+      "titleArabic": "العطاء النوعي والاحتفاظ النوعي",
+      "moduleId": "storage",
+      "pages": [
+        29,
+        30,
+        31
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-9",
+      "sourceId": "9",
+      "lessonIndex": 10,
+      "titleArabic": "تحرّر الماء في الخزان المحصور",
+      "moduleId": "storage",
+      "pages": [
+        32,
+        33
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-10",
+      "sourceId": "10",
+      "lessonIndex": 0,
+      "titleArabic": "وسط مسامي وحساب على مساحة كلية",
+      "moduleId": "darcy",
+      "pages": [
+        2,
+        3
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-10",
+      "sourceId": "10",
+      "lessonIndex": 1,
+      "titleArabic": "قانون دارسي والميل الهيدروليكي",
+      "moduleId": "darcy",
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-10",
+      "sourceId": "10",
+      "lessonIndex": 2,
+      "titleArabic": "سرعة المسام والنقلية",
+      "moduleId": "darcy",
+      "pages": [
+        8,
+        9
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-10",
+      "sourceId": "10",
+      "lessonIndex": 3,
+      "titleArabic": "افتراض دوبوي وحدود النموذج",
+      "moduleId": "well",
+      "pages": [
+        10,
+        11,
+        13,
+        19
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-10",
+      "sourceId": "10",
+      "lessonIndex": 4,
+      "titleArabic": "مخطط بئر الضخ وآبار المراقبة",
+      "moduleId": "well",
+      "pages": [
+        12,
+        17,
+        23,
+        24
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-10",
+      "sourceId": "10",
+      "lessonIndex": 5,
+      "titleArabic": "غير المحصور: فرق مربعي الرأس",
+      "moduleId": "well",
+      "pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-10",
+      "sourceId": "10",
+      "lessonIndex": 6,
+      "titleArabic": "المحصور: السمك ثابت والنقلية حاسمة",
+      "moduleId": "well",
+      "pages": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-10",
+      "sourceId": "10",
+      "lessonIndex": 7,
+      "titleArabic": "الهبوط ونصف قطر التأثير",
+      "moduleId": "well",
+      "pages": [
+        23,
+        24
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-10",
+      "sourceId": "10",
+      "lessonIndex": 8,
+      "titleArabic": "تراكب هبوط عدة آبار",
+      "moduleId": "wellfield",
+      "pages": [
+        25,
+        26,
+        27
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-10",
+      "sourceId": "10",
+      "lessonIndex": 9,
+      "titleArabic": "مثال مراقبة: من الهبوط إلى السمك المشبع",
+      "moduleId": "well",
+      "pages": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    },
+    {
+      "bookId": "ce341-10",
+      "sourceId": "10",
+      "lessonIndex": 10,
+      "titleArabic": "مثال محصور: الوحدات واتجاه الناتج",
+      "moduleId": "well",
+      "pages": [
+        32,
+        33
+      ],
+      "coverageType": "formula-or-model-with-stated-assumptions"
+    }
+  ],
+  "readingOnlyTopicsArabic": [
+    "السيلابس والمناخ والاستدامة والجفاف والبصمات وواجبMostadam قراءات وتكليفات، وليست مسائل ذات جواب عددي واحد.",
+    "تصنيف الحدود والجريان والضغط في الميل الكبير ومعاملاαوβ تبقى قراءات ما لم تنفذ فروع مدخلاتها كاملة.",
+    "أنواع الخزانات والتبادل مع المجاري وPETمقابلAET مفاهيم مرجعية.",
+    "نظرية باكنغهام والتجانس والعلاقات الدالية غير المعينة في المصدر لا تتحول إلى تنبؤ عددي بمجرد حساب مجموعةلابعدية."
+  ],
+  "methodsNotSuppliedByFilesArabic": [
+    "هيدروغراف الوحدة والطريقة العقلانية Q=CiA ليستا منهجين حسابيين متكاملين في الملفات المحددة.",
+    "Theis والجريان الجوفي العابر والتسرب متعدد الطبقات لا يستنتج من معادلات ثيم المستقرة.",
+    "معايرةIDF المكانية وجداولLa وساعات النهار وK للمحاصيل لا تخمن.",
+    "Meyer وRohwer وPenman مذكورة بالأسماء؛ لا تنسب للمصدر معادلة مكتملة غير معروضة.",
+    "Navier–Stokes والتعرية والترسيب ونقل الملوثات وشبكات الأنابيب المضغوطة خارج هذه الحاسبات."
+  ],
+  "verification": {
+    "sourceBooks": 13,
+    "sourceLessons": 118,
+    "mappedModuleCount": 19,
+    "allBooksLinked": true,
+    "visuallyRecheckedNow": [
+      "8:3",
+      "8:8",
+      "8:9",
+      "8:16",
+      "8:20"
+    ],
+    "sourceCases": {
+      "phi_mmhr": 16.5,
+      "wForTotal3hr_mmhr": 15.333333333333334,
+      "returnPeriod_11_over_6": 1.8333333333333333,
+      "risk10years": 0.9996234928814165
+    },
+    "katexFormulasParsed": 64
+  }
+}

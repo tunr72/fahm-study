@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc"><meta name="description" content="فهم، مساحة هادئة لقراءة شباترك وشرحها وتلخيصها وترجمتها.">
+  <title>فهم — مساحة مذاكرتك</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' rx='24' fill='%234f64dc'/%3E%3Ctext x='40' y='56' text-anchor='middle' font-family='Arial' font-size='48' fill='white'%3Eف%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="interactive-book.css"><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="textbook.css"><link rel="stylesheet" href="pdf-examples.css"><link rel="stylesheet" href="account.css">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css"><link rel="stylesheet" href="model-picker.css"><link rel="stylesheet" href="voice-call.css">
+  <script defer src="vendor/katex/katex.min.js"></script><script defer src="vendor/katex/auto-render.min.js"></script>
+  <script defer src="vendor/mammoth.browser.min.js"></script><script defer src="vendor/jszip.min.js"></script>
+  <script type="module" src="app.js"></script>
+<link rel="stylesheet" href="./water-simulator.css">
+<link rel="stylesheet" href="./water-city.css">
+<link rel="stylesheet" href="statistics.css">
+<link rel="stylesheet" href="course-library.css">
+<link rel="stylesheet" href="i18n.css">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="stylesheet" href="offline.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#library" aria-label="فهم، الرئيسية"><span class="brand-mark" translate="no">ف</span><span>فهم<span class="brand-caption">مساحة مذاكرتك</span></span></a>
+      <nav aria-label="التنقل الرئيسي">
+        <button class="nav-item active" data-nav="library"><span data-icon="library"></span>مكتبتي</button>
+        <button class="nav-item" data-nav="books"><span data-icon="book"></span>الكتب التفاعلية</button>
+        <button class="nav-item" data-nav="stats"><span data-icon="stats"></span>إحصائياتي</button>
+        <button class="nav-item" data-nav="notes"><span data-icon="note"></span>ملاحظاتي</button>
+        <button class="nav-item" data-nav="settings"><span data-icon="settings"></span>الإعدادات</button>
+      </nav>
+      <div class="sidebar-foot"><span class="privacy-dot"></span><div>مساحتك الخاصة<small>نسخة أولية · الحفظ على هذا الجهاز</small></div></div>
+    </aside>
+    <main id="main">
+      <header class="topbar"><div class="breadcrumb" id="breadcrumb">مكتبتي</div><div class="top-actions"><button type="button" class="language-toggle" id="language-toggle" translate="no">English</button><button class="icon-btn" id="theme-toggle" aria-label="تغيير المظهر" title="المظهر"><span data-icon="sun"></span></button><button class="avatar" translate="no" id="profile-button" aria-label="الإعدادات">ف</button></div></header>
+      <div id="view"></div>
+    </main>
+  </div>
+  <button id="robot-toggle" class="robot-launcher" aria-label="فتح مساعد فهم" aria-expanded="false"><span class="robot"><span class="antenna"></span><span class="robot-head"><span class="robot-face"><i></i><i></i></span><span class="robot-shine"></span></span><span class="robot-body"></span></span><span class="robot-label">معك، لتفهم</span></button>
+  <section id="assistant" class="assistant hidden" aria-label="مساعد فهم">
+    <header class="assistant-head"><div><strong>مساعد فهم</strong><small id="connection-label">أضف مفتاحك من الإعدادات</small></div><div class="row"><button class="icon-btn" id="new-chat" aria-label="محادثة جديدة" title="محادثة جديدة"><span data-icon="plus"></span></button><button class="icon-btn" id="close-assistant" aria-label="إغلاق المساعد"><span data-icon="close"></span></button></div></header>
+    <div class="source-control" role="group" aria-label="مصدر الإجابة"><button class="active" data-source="material">المادة فقط</button><button data-source="expanded">شرح موسّع</button></div><div class="assistant-call-row"><button type="button" class="call-launch" id="start-voice-call">◖◗ بدء مكالمة صوتية</button></div>
+    <div id="chat" class="chat" aria-live="polite"></div>
+    <div id="voice-playback" class="voice-playback hidden" aria-label="مشغّل القراءة"><div class="row"><span class="voice-indicator" aria-hidden="true"></span><span id="playback-label" role="status"></span><button class="icon-btn" data-audio-pause aria-label="إيقاف القراءة مؤقتًا">إيقاف مؤقت</button><button class="icon-btn" data-audio-stop aria-label="إيقاف القراءة">×</button></div><progress id="playback-progress" max="100" value="0" aria-label="تقدم القراءة"></progress></div>
+    <div id="selected-context" class="selected-context hidden"></div>
+    <form id="chat-form" class="chat-form"><label class="sr-only" for="chat-input">سؤالك</label><textarea id="chat-input" rows="2" placeholder="ما الذي تريد فهمه؟"></textarea><div class="composer-tools"><button type="button" class="icon-btn" id="mic-button" aria-label="تحدث بصوتك" title="تحدث بصوتك"><span data-icon="mic"></span></button><button type="button" class="icon-btn" id="stop-voice" aria-label="إيقاف القراءة" title="إيقاف القراءة"><span data-icon="volume"></span></button><span id="voice-status"></span><button type="submit" class="send-button" id="send-button" aria-label="إرسال"><span data-icon="up"></span></button></div></form>
+  </section>
+  <div id="selection-menu" class="selection-menu hidden" role="group" aria-label="أدوات التحديد">
+    <div class="selection-primary" role="toolbar" aria-label="أدوات سريعة"><button data-action="explain">اشرح</button><button data-action="summarize">لخّص</button><button data-action="translate">ترجم</button><button data-action="note">ملاحظة</button><button id="selection-more" aria-expanded="false" aria-controls="selection-extra">المزيد ▾</button><button data-action="clear" aria-label="إلغاء التحديد">×</button></div>
+    <div id="selection-extra" class="selection-extra hidden" role="group" aria-label="خيارات المذاكرة"><button data-action="simplify">بسّط أكثر</button><button data-action="example">أعطني مثالًا</button><button data-action="terms">اشرح المصطلحات</button><button data-action="steps">اشرح خطوة بخطوة</button><button data-action="compare">قارن الأفكار</button><button data-action="keypoints">أهم النقاط</button><button data-action="quiz">اختبرني</button><button data-action="flashcards">بطاقات مراجعة</button><button data-action="visualize">جسّد المفهوم</button><button data-action="science">قراءة المعادلة أو الجدول</button><button data-action="custom">اسأل عن التحديد</button><button data-action="listen">استمع للنص</button><button data-action="copy">نسخ النص</button></div>
+  </div>
+  <dialog id="folder-dialog"><form id="folder-form"><div class="dialog-heading"><h2>مجلد جديد</h2><button type="button" class="icon-btn" data-close-dialog aria-label="إغلاق">×</button></div><label for="folder-name">اسم المجلد</label><input id="folder-name" placeholder="مثلًا: علم الأحياء" required maxlength="70" autocomplete="off"><div class="dialog-actions"><button class="primary" type="submit">إنشاء المجلد</button></div></form></dialog>
+  <dialog id="confirm-dialog"><h2 id="confirm-title"></h2><p id="confirm-description"></p><div class="dialog-actions"><button id="confirm-yes" class="primary danger">حذف</button><button id="confirm-no" class="secondary">إلغاء</button></div></dialog>
+  <dialog id="science-dialog" class="science-dialog"><div class="dialog-heading"><h2>قراءة علمية</h2><button type="button" class="icon-btn" id="close-science" aria-label="إغلاق القراءة العلمية">×</button></div><p id="science-status" role="status"></p><div class="science-columns"><div><small>الأصل</small><img id="science-original" alt="الصفحة أو المنطقة الأصلية للمراجعة"></div><div><small>القراءة المستخرجة</small><div id="science-preview" class="science-preview"></div></div></div><label for="science-editor">راجع الرموز والصيغ، ويمكنك تعديلها</label><textarea id="science-editor" dir="auto" spellcheck="false"></textarea><label class="check-label"><input type="checkbox" id="science-reviewed">راجعت القراءة وقارنتها بالأصل</label><div class="dialog-actions"><button class="primary" id="save-science">حفظ القراءة</button><button class="secondary" id="discard-science">إلغاء</button></div><small>الاستخراج آلي وقد يخطئ. مواضع الكتل البصرية تقريبية، ومطابقة الاقتباس لا تثبت صحة تفسيره.</small></dialog>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <div id="offline-banner" class="offline-banner" role="status" aria-live="polite" hidden>أنت دون اتصال. ملفاتك وكتبك المحفوظة تعمل؛ المساعد الصوتي والذكاء الاصطناعي يحتاجان الإنترنت.</div>
+  <input id="file-input" type="file" accept=".pdf,.docx,.pptx,.txt,.png,.jpg,.jpeg,.webp" multiple hidden>
+  <script>
+    (() => {
+      const banner = document.getElementById('offline-banner');
+      const update = () => { banner.hidden = navigator.onLine; };
+      addEventListener('online', update);
+      addEventListener('offline', update);
+      update();
+      if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+        navigator.serviceWorker.register('./offline-cache.js', { scope: './' }).catch(() => {});
+      }
+    })();
+  </script>
+</body></html>

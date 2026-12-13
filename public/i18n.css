@@ -1,0 +1,20 @@
+.language-toggle{border:1px solid var(--line);background:var(--surface);border-radius:9px;min-height:35px;min-width:72px;padding:5px 11px;font-size:12px;color:var(--ink);white-space:nowrap}.language-toggle:hover{border-color:var(--blue);background:var(--blue-soft)}
+.lecture-title h3{display:flex;flex-direction:column;gap:5px}.lecture-title-ar,.lecture-title-en{display:block}.lecture-title-en{font-size:12px;font-weight:400;color:var(--muted);line-height:1.55;letter-spacing:0}.course-grid .course-lecture h3{min-height:94px}
+:root[lang=en] body{font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}
+:root[dir=ltr] .sidebar{inset:0 auto 0 0;border-left:0;border-right:1px solid var(--line)}:root[dir=ltr] main{margin-right:0;margin-left:228px}
+:root[dir=ltr] .nav-item,:root[dir=ltr] .folder-card,:root[dir=ltr] .file-open,:root[dir=ltr] .note-card{text-align:left}
+:root[dir=ltr] .brand-mark{border-radius:16px 16px 16px 8px}:root[dir=ltr] .hero-art{transform:scaleX(-1)}
+:root[dir=ltr] .breadcrumb{min-width:0;flex-wrap:wrap}:root[dir=ltr] .top-actions{flex-shrink:0}
+:root[dir=ltr] .assistant{left:auto;right:26px}:root[dir=ltr] .robot-launcher{left:auto;right:28px}
+:root[dir=ltr] .lecture-title-en{order:-1;font-size:17px;font-weight:600;color:var(--ink);line-height:1.65}:root[dir=ltr] .lecture-title-ar{font:400 13px/1.7 'IBM Plex Sans Arabic',Tahoma,sans-serif;color:var(--muted)}
+:root[dir=ltr] .course-heading h1{letter-spacing:-1px}:root[dir=ltr] .course-overview-main h2{font-size:25px;letter-spacing:-.7px}
+:root[dir=ltr] .course-resume svg:last-child,:root[dir=ltr] .lecture-actions .primary svg{transform:scaleX(-1)}
+:root[dir=ltr] .course-search input{text-align:left}:root[dir=ltr] .lecture-actions button{font-size:12px}
+:root[lang=en] :is(.tb-page,.ib-lesson,.ib-reading,.pe-text,.pe-explanation,.pe-statement,.studio-reading,.ws-panel,.ws-results,.stats-file,.stats-definition,.settings,.voice-call-panel){direction:ltr;text-align:left}
+:root[lang=en] :is(.katex,.katex-display,.textLayer,.text-document){font-family:inherit}
+:root[dir=ltr] :is(.pe-givens,.ib-givens,.ws-inputs){direction:ltr}
+:root[lang=en] .city-label,:root[lang=en] .tb-part-name{direction:ltr}
+@media(max-width:1100px){:root[dir=ltr] main{margin-left:190px}.lecture-title-en{font-size:11px}:root[dir=ltr] .lecture-title-en{font-size:15px}}
+@media(max-width:700px){:root[dir=ltr] .sidebar{inset:auto 0 0;border-right:0}:root[dir=ltr] main{margin:0;width:100%}:root[dir=ltr] .assistant{inset:auto 10px 80px 10px}:root[dir=ltr] .robot-launcher{right:18px;left:auto}.top-actions{gap:10px}.language-toggle{min-width:64px;font-size:11px;padding:5px 8px}.topbar .breadcrumb{max-width:55%;font-size:11px}:root[lang=en] .nav-item{font-size:9px;padding-inline:9px}.course-grid .course-lecture h3{min-height:0}:root[dir=ltr] .course-overview-main h2{font-size:21px}}
+
+.bilingual-book-title{display:flex;flex-direction:column;gap:5px}.dialog-language-toggle{flex-shrink:0;align-self:center;margin-inline:6px}:root[lang=en] .nav-item{font-size:13px;line-height:1.5}:root[lang=en] .city-panel,:root[lang=en] .city-info,:root[lang=en] .tb-toc,:root[lang=en] .tb-focus-panel{direction:ltr;text-align:left}@media(max-width:700px){:root[lang=en] .nav-item{font-size:9px}.dialog-language-toggle{font-size:10px;min-width:58px;padding-inline:7px}}

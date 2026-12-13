@@ -1,0 +1,16 @@
+function failure(data,status){return Error(status===401?'مفتاح OpenRouter غير صالح. راجعه من الإعدادات.':status===402?'رصيد OpenRouter غير كافٍ لهذا الطلب.':status===429?'وصلت إلى حد الطلبات. حاول بعد قليل.':'تعذّر إكمال الطلب: '+(data?.error?.message||status||'انقطع البث.'));}
+const content=v=>typeof v==='string'?v:Array.isArray(v)?v.filter(x=>x.type==='text').map(x=>x.text).join(''):'';
+export async function readCompletion(response,onDelta){
+ if(!response.ok||!onDelta||!(response.headers.get('content-type')||'').includes('text/event-stream')){
+  let data;try{data=await response.json();}catch{throw Error('تعذّرت قراءة استجابة OpenRouter.');}
+  if(!response.ok||data.error)throw failure(data,response.status);
+  const m=data.choices?.[0]?.message,text=content(m?.content);if(!text.trim())throw Error('لم يُرجع النموذج إجابة نصّية. جرّب نموذجًا آخر.');onDelta?.(text,text);return {text,annotations:m?.annotations||[]};
+ }
+ if(!response.body)throw Error('لم يصل بث الرد.');
+ const reader=response.body.getReader(),decoder=new TextDecoder();let buffer='',text='',done=false,finished=false,annotations=[];
+ function frame(raw){const payload=raw.split('\n').filter(l=>l.startsWith('data:')).map(l=>l.slice(5).trimStart()).join('\n');if(!payload)return;if(payload==='[DONE]'){done=true;return;}let data;try{data=JSON.parse(payload);}catch{throw Error('وصل جزء غير مقروء من الرد؛ حاول مجددًا.');}if(data.error)throw failure(data,0);const choice=data.choices?.[0];if(choice?.finish_reason==='error')throw failure(data,0);if(choice?.finish_reason)finished=true;const delta=content(choice?.delta?.content);if(delta){text+=delta;onDelta(delta,text);}if(choice?.delta?.annotations)annotations.push(...choice.delta.annotations);}
+ try{while(!done){const r=await reader.read();buffer+=decoder.decode(r.value||new Uint8Array(),{stream:!r.done}).replace(/\r\n/g,'\n');let at;while((at=buffer.indexOf('\n\n'))>=0){frame(buffer.slice(0,at));buffer=buffer.slice(at+2);if(done)break;}if(r.done){if(buffer.trim())frame(buffer);break;}}if(!done&&!finished)throw Error('انقطع الرد قبل اكتماله؛ النص الجزئي ظاهر ويمكنك إعادة السؤال.');if(!text.trim())throw Error('لم يُرجع النموذج إجابة نصّية. جرّب نموذجًا آخر.');return {text,annotations};}finally{try{await reader.cancel();}catch{}reader.releaseLock();}
+}
+// Keep decimal numbers intact; start audio after a whole sentence or a short clause.
+export function speechPassages(buffer,flush=false){const parts=[];let rest=buffer;while(rest.length){const m=rest.match(flush?/[.!?؟؛\n](?=\s|$)/:/[.!?؟؛\n](?=\s)/),limit=m?m.index+1:rest.length>230?rest.lastIndexOf(' ',210):-1;if(limit<1)break;parts.push(rest.slice(0,limit).trim());rest=rest.slice(limit).trimStart();}if(flush&&rest.trim()){parts.push(rest.trim());rest='';}return {parts:parts.filter(Boolean),rest};}
+export function passageQueue(signal){let items=[],ended=false,wake=null;const close=()=>{ended=true;wake?.();wake=null;};signal?.addEventListener('abort',close,{once:true});return {push(text){if(!ended){items.push(text);wake?.();wake=null;}},close,[Symbol.asyncIterator]:async function*(){try{while(true){if(signal?.aborted)return;if(items.length){yield items.shift();continue;}if(ended)return;await new Promise(resolve=>wake=resolve);}}finally{signal?.removeEventListener('abort',close);}}};}

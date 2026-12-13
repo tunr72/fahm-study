@@ -1,0 +1,12 @@
+let cataloguePromise;
+export const normalizedName=name=>String(name).normalize('NFKC').trim().replace(/\s+/g,' ').toLowerCase();
+export function loadBuiltins(){if(!cataloguePromise)cataloguePromise=fetch(new URL('./content/ce341-books.json',import.meta.url)).then(r=>{if(!r.ok)throw Error('تعذّر تحميل كتب المادة. حدّث الصفحة وحاول مجددًا.');return r.json();}).catch(e=>{cataloguePromise=null;throw e;});return cataloguePromise;}
+export async function getBuiltin(file){const books=await loadBuiltins(),candidate=books.find(b=>normalizedName(b.filename)===normalizedName(file.name)&&b.pageCount===file.pages?.length);if(!candidate)return null;
+ if(candidate.sourceHash&&file.blob){const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await file.blob.arrayBuffer())),b=>b.toString(16).padStart(2,'0')).join('');if(hash!==candidate.sourceHash)return null;}
+ return candidate;
+}
+export function hydrateBuiltin(source){let progress={};try{progress=JSON.parse(localStorage.getItem(accountStorageKey('fahm-builtin-progress-'+source.id))||'{}');if(!progress||typeof progress!=='object'||Array.isArray(progress))progress={};}catch{}return {...source,builtin:true,progress};}
+export function saveBuiltin(book){localStorage.setItem(accountStorageKey('fahm-builtin-progress-'+book.id),JSON.stringify(book.progress));}
+export function exportBuiltinProgress(){const progress={},prefix=`fahm-account:${sessionStorage.getItem('fahm-active-account-id')||''}:`;for(let i=0;i<localStorage.length;i++){const stored=localStorage.key(i);if(!stored?.startsWith(prefix))continue;const key=stored.slice(prefix.length);if(/^fahm-builtin-progress-ce341-[\w-]+$/.test(key)){try{progress[key]=JSON.parse(localStorage.getItem(stored));}catch{}}}return progress;}
+export function importBuiltinProgress(progress){if(!progress||typeof progress!=='object'||Array.isArray(progress))return;for(const [key,value]of Object.entries(progress).slice(0,100)){if(!/^fahm-builtin-progress-ce341-[\w-]+$/.test(key)||!value||typeof value!=='object')continue;const clean={};for(const [i,v]of Object.entries(value).slice(0,200)){if(/^\d{1,3}$/.test(i)&&v&&typeof v==='object')clean[i]={chosen:Number.isInteger(v.chosen)&&v.chosen>=0&&v.chosen<10?v.chosen:null,touched:v.touched===true,revealed:v.revealed===true,visited:Array.isArray(v.visited)?[...new Set(v.visited.filter(n=>Number.isInteger(n)&&n>=0&&n<16))].slice(0,16):[]};}localStorage.setItem(accountStorageKey(key),JSON.stringify(clean));}}
+import {accountStorageKey} from './account-storage.js';

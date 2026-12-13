@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "فهم — مساحة مذاكرتك",
+  "short_name": "فهم",
+  "description": "اقرأ موادك، وتعلّم بالكتب التفاعلية والمحاكاة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fc",
+  "theme_color": "#5364d9",
+  "icons": [
+    { "src": "./icons/fahm.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
